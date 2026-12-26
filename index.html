@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataLab EMINES</title>
+  <meta
+    name="description"
+    content="DataLab EMINES : club étudiant de l'UM6P dédié à la science des données et à l'intelligence artificielle, fondé en juin 2019."
+  />
+  <link rel="canonical" href="https://data-lab.ma/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DataLab EMINES" />
+  <meta property="og:title" content="DataLab EMINES" />
+  <meta
+    property="og:description"
+    content="Club étudiant de l'UM6P dédié à la science des données et à l'intelligence artificielle, fondé en juin 2019 à l'EMINES."
+  />
+  <meta property="og:url" content="https://data-lab.ma/" />
+  <meta property="og:image" content="https://data-lab.ma/assets/misc/opengraph_datalab.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DataLab EMINES" />
+  <meta name="twitter:image" content="https://data-lab.ma/assets/misc/opengraph_datalab.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/misc/datalab_letter_a.svg" />
+
+  <!-- Apply saved theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('datalab_theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Brand Typography (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:ital,wght@0,200;0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-route="home">
+  <!-- Shared Inner Header (Wireframe: Left [☰ + FR v + Theme], Right [Logo]) -->
+  <header class="site-header" id="siteHeader" hidden>
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="menuToggleBtn"
+          aria-label="Ouvrir le menu"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          aria-controls="navPopupOverlay"
+        >
+          <span class="hamburger-btn__line"></span>
+          <span class="hamburger-btn__line"></span>
+          <span class="hamburger-btn__line"></span>
+        </button>
+
+        <div class="lang-dropdown" data-lang-dropdown>
+          <button
+            type="button"
+            class="lang-dropdown__trigger"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-label="Changer de langue"
+          >
+            <span class="lang-dropdown__code" data-lang-code>FR</span>
+            <svg class="lang-dropdown__chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" aria-hidden="true">
+              <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+            </svg>
+          </button>
+          <ul class="lang-dropdown__menu" role="listbox" aria-label="Language">
+            <li>
+              <button type="button" class="lang-dropdown__option" data-set-lang="fr" role="option">
+                <span class="lang-dropdown__opt-code">FR</span>
+                <span>Français</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="lang-dropdown__option" data-set-lang="en" role="option">
+                <span class="lang-dropdown__opt-code">EN</span>
+                <span>English</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          data-theme-toggle
+          aria-label="Basculer le thème clair ou sombre"
+          title="Thème clair / sombre"
+        >
+          <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+          </svg>
+          <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="8" y="8" width="8" height="8" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+          </svg>
+        </button>
+      </div>
+
+      <a href="#home" class="site-header__logo" data-nav="home" aria-label="DataLab EMINES">
+        <img
+          src="assets/logos/color/logo_rect_transparent_black_txt_datalab.svg"
+          data-brand-logo
+          alt="DataLab EMINES"
+          width="148"
+          height="49"
+        />
+      </a>
+    </div>
+  </header>
+
+  <!-- Mini Popup Navigation Modal (replaces lateral drawer) -->
+  <div
+    class="popup-overlay"
+    id="navPopupOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Navigation"
+    hidden
+  >
+    <div class="nav-popup-wrap">
+      <div class="nav-popup__shadow" aria-hidden="true"></div>
+      <div class="nav-popup">
+        <button
+          type="button"
+          class="nav-popup__close"
+          id="navPopupCloseBtn"
+          aria-label="Fermer le menu"
+        >
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2 2L16 16M16 2L2 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" />
+          </svg>
+        </button>
+
+        <nav class="nav-popup__links" aria-label="Navigation principale">
+          <a href="#home" class="popup-link" data-nav="home" data-i18n="nav.home">Accueil</a>
+          <a href="#about" class="popup-link" data-nav="about" data-i18n="nav.about">Le club</a>
+          <a href="#events" class="popup-link" data-nav="events" data-i18n="nav.events">Événements</a>
+          <a href="#projects" class="popup-link" data-nav="projects" data-i18n="nav.projects">Projets</a>
+        </nav>
+
+        <div class="nav-popup__footer">
+          <a href="mailto:datalab@emines.um6p.ma" class="mono-link">datalab@emines.um6p.ma</a>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/emines_datalab/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              aria-label="Instagram @emines_datalab"
+              title="Instagram @emines_datalab"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                <rect x="16.5" y="6.5" width="1.5" height="1.5" fill="currentColor" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/company/emines-data/posts/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              aria-label="LinkedIn DataLab EMINES"
+              title="LinkedIn DataLab EMINES"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 10.5V16.5M8 7.5V7.6M12 16.5V10.5M12 12.8C12 11.4 13 10.5 14.3 10.5C15.5 10.5 16.3 11.3 16.3 12.8V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="appMain">
+    <!-- ============================================================
+         VIEW 1: HOME (Wireframe Top-Left, Minimal Swiss Split)
+         ============================================================ -->
+    <section class="view view--home is-active is-entering" id="view-home" data-view="home" aria-label="Accueil">
+      <div class="home-stage">
+        <div class="home-grid">
+          <div class="home-brand">
+            <svg
+              id="homeLogoSvg"
+              class="home-brand__logo home-logo-svg"
+              viewBox="0 0 283 93"
+              width="400"
+              height="131"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="DataLab EMINES"
+            >
+              <defs>
+                <clipPath id="dl-clip-d" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M2.816 61V18.248H16.896C20.3947 18.248 23.6373 18.6107 26.624 19.336C29.6533 20.0187 32.2773 21.192 34.496 22.856C36.7573 24.4773 38.5067 26.6747 39.744 29.448C41.024 32.1787 41.664 35.5707 41.664 39.624C41.664 43.72 41.024 47.1333 39.744 49.864C38.5067 52.5947 36.7573 54.792 34.496 56.456C32.2773 58.0773 29.6533 59.2507 26.624 59.976C23.6373 60.6587 20.3947 61 16.896 61H2.816ZM12.928 52.488H17.088C18.9227 52.488 20.672 52.3387 22.336 52.04C24.0427 51.7413 25.5573 51.1653 26.88 50.312C28.2453 49.416 29.312 48.1147 30.08 46.408C30.848 44.7013 31.232 42.44 31.232 39.624C31.232 36.808 30.848 34.5467 30.08 32.84C29.312 31.0907 28.2453 29.7893 26.88 28.936C25.5573 28.04 24.0427 27.4427 22.336 27.144C20.672 26.8027 18.9227 26.632 17.088 26.632H12.928V52.488Z" />
+                </clipPath>
+                <clipPath id="dl-clip-t" clipPathUnits="userSpaceOnUse">
+                  <path d="M96.095 61V27.144H82.335V18.248H119.903V27.144H106.143V61H96.095Z" />
+                </clipPath>
+                <clipPath id="dl-clip-a2" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M116.945 61L133.137 18.248H144.273L160.465 61H149.457L146.897 53.384H130.513L127.953 61H116.945ZM133.265 45.192H144.145L138.641 28.936L133.265 45.192Z" />
+                </clipPath>
+                <clipPath id="dl-clip-a3" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M197.32 61L213.512 18.248H224.648L240.84 61H229.832L227.272 53.384H210.888L208.328 61H197.32ZM213.64 45.192H224.52L219.016 28.936L213.64 45.192Z" />
+                </clipPath>
+                <clipPath id="dl-clip-b" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M244.004 61V18.248H262.692C265.806 18.248 268.58 18.568 271.012 19.208C273.444 19.8053 275.364 20.9147 276.772 22.536C278.222 24.1147 278.948 26.3973 278.948 29.384C278.948 31.3467 278.5 33.0747 277.604 34.568C276.75 36.0613 275.513 37.2987 273.892 38.28C275.897 38.9627 277.518 40.072 278.756 41.608C280.036 43.144 280.676 45.2133 280.676 47.816C280.676 51.016 279.95 53.576 278.5 55.496C277.092 57.416 275.086 58.824 272.484 59.72C269.881 60.5733 266.852 61 263.396 61H244.004ZM254.116 35.144H263.012C264.718 35.144 266.041 34.76 266.98 33.992C267.961 33.1813 268.452 32.1147 268.452 30.792C268.452 29.4267 267.961 28.3813 266.98 27.656C266.041 26.888 264.718 26.504 263.012 26.504H254.116V35.144ZM254.116 52.616H263.46C265.636 52.616 267.257 52.1893 268.324 51.336C269.433 50.44 269.988 49.2453 269.988 47.752C269.988 46.2587 269.433 45.0853 268.324 44.232C267.257 43.3787 265.636 42.952 263.46 42.952H254.116V52.616Z" />
+                </clipPath>
+              </defs>
+
+              <!-- Curved-stroke drawn standard letters: D, T, A2, A3, B -->
+              <g clip-path="url(#dl-clip-d)">
+                <path
+                  class="logo-draw logo-draw--d"
+                  pathLength="100"
+                  d="M7.8 63 L7.8 22.5 C25.5 22.5 37.2 24 37.2 39.6 C37.2 55.2 25.5 56.8 5 56.8"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  class="logo-solid logo-solid--d"
+                  fill-rule="evenodd"
+                  d="M2.816 61V18.248H16.896C20.3947 18.248 23.6373 18.6107 26.624 19.336C29.6533 20.0187 32.2773 21.192 34.496 22.856C36.7573 24.4773 38.5067 26.6747 39.744 29.448C41.024 32.1787 41.664 35.5707 41.664 39.624C41.664 43.72 41.024 47.1333 39.744 49.864C38.5067 52.5947 36.7573 54.792 34.496 56.456C32.2773 58.0773 29.6533 59.2507 26.624 59.976C23.6373 60.6587 20.3947 61 16.896 61H2.816ZM12.928 52.488H17.088C18.9227 52.488 20.672 52.3387 22.336 52.04C24.0427 51.7413 25.5573 51.1653 26.88 50.312C28.2453 49.416 29.312 48.1147 30.08 46.408C30.848 44.7013 31.232 42.44 31.232 39.624C31.232 36.808 30.848 34.5467 30.08 32.84C29.312 31.0907 28.2453 29.7893 26.88 28.936C25.5573 28.04 24.0427 27.4427 22.336 27.144C20.672 26.8027 18.9227 26.632 17.088 26.632H12.928V52.488Z"
+                  fill="var(--logo-ink)"
+                />
+              </g>
+
+              <g clip-path="url(#dl-clip-t)">
+                <path
+                  class="logo-draw logo-draw--t1"
+                  pathLength="100"
+                  d="M79 22.7 C93 21.6 107 23.8 123 22.7"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="logo-draw logo-draw--t2"
+                  pathLength="100"
+                  d="M101.1 21 C100.2 35 102 48 101.1 63"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="logo-solid logo-solid--t"
+                  d="M96.095 61V27.144H82.335V18.248H119.903V27.144H106.143V61H96.095Z"
+                  fill="var(--logo-ink)"
+                />
+              </g>
+
+              <g clip-path="url(#dl-clip-a2)">
+                <path
+                  class="logo-draw logo-draw--a2"
+                  pathLength="100"
+                  d="M121.5 63 C127.5 44 133.5 26 138.7 19.5 C144 26 150 44 156 63"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  class="logo-draw logo-draw--a2bar"
+                  pathLength="100"
+                  d="M128 49.3 Q138.7 48.2 149.5 49.3"
+                  stroke="var(--logo-ink)"
+                  stroke-width="14"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="logo-solid logo-solid--a2"
+                  fill-rule="evenodd"
+                  d="M116.945 61L133.137 18.248H144.273L160.465 61H149.457L146.897 53.384H130.513L127.953 61H116.945ZM133.265 45.192H144.145L138.641 28.936L133.265 45.192Z"
+                  fill="var(--logo-ink)"
+                />
+              </g>
+
+              <g clip-path="url(#dl-clip-a3)">
+                <path
+                  class="logo-draw logo-draw--a3"
+                  pathLength="100"
+                  d="M201.9 63 C207.9 44 213.9 26 219.1 19.5 C224.4 26 230.4 44 236.4 63"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  class="logo-draw logo-draw--a3bar"
+                  pathLength="100"
+                  d="M208.4 49.3 Q219.1 48.2 229.9 49.3"
+                  stroke="var(--logo-ink)"
+                  stroke-width="14"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="logo-solid logo-solid--a3"
+                  fill-rule="evenodd"
+                  d="M197.32 61L213.512 18.248H224.648L240.84 61H229.832L227.272 53.384H210.888L208.328 61H197.32ZM213.64 45.192H224.52L219.016 28.936L213.64 45.192Z"
+                  fill="var(--logo-ink)"
+                />
+              </g>
+
+              <g clip-path="url(#dl-clip-b)">
+                <path
+                  class="logo-draw logo-draw--b1"
+                  pathLength="100"
+                  d="M249.1 17.5 C248.4 33 249.8 47 249.1 63"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                />
+                <path
+                  class="logo-draw logo-draw--b2"
+                  pathLength="100"
+                  d="M248 22.3 C266.5 22.3 274.5 23.6 274.5 30.8 C274.5 37.6 265 39.0 249 39.0 C267.5 39.0 276.2 41.2 276.2 47.8 C276.2 55.2 267 56.8 247 56.8"
+                  stroke="var(--logo-ink)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  class="logo-solid logo-solid--b"
+                  fill-rule="evenodd"
+                  d="M244.004 61V18.248H262.692C265.806 18.248 268.58 18.568 271.012 19.208C273.444 19.8053 275.364 20.9147 276.772 22.536C278.222 24.1147 278.948 26.3973 278.948 29.384C278.948 31.3467 278.5 33.0747 277.604 34.568C276.75 36.0613 275.513 37.2987 273.892 38.28C275.897 38.9627 277.518 40.072 278.756 41.608C280.036 43.144 280.676 45.2133 280.676 47.816C280.676 51.016 279.95 53.576 278.5 55.496C277.092 57.416 275.086 58.824 272.484 59.72C269.881 60.5733 266.852 61 263.396 61H244.004ZM254.116 35.144H263.012C264.718 35.144 266.041 34.76 266.98 33.992C267.961 33.1813 268.452 32.1147 268.452 30.792C268.452 29.4267 267.961 28.3813 266.98 27.656C266.041 26.888 264.718 26.504 263.012 26.504H254.116V35.144ZM254.116 52.616H263.46C265.636 52.616 267.257 52.1893 268.324 51.336C269.433 50.44 269.988 49.2453 269.988 47.752C269.988 46.2587 269.433 45.0853 268.324 44.232C267.257 43.3787 265.636 42.952 263.46 42.952H254.116V52.616Z"
+                  fill="var(--logo-ink)"
+                />
+              </g>
+
+              <!-- Node-graph A1: dot 1 -> pause -> top dot -> pause -> right dot -->
+              <line
+                class="logo-a-leg logo-a-leg--1"
+                pathLength="100"
+                x1="48.7775"
+                y1="57.4443"
+                x2="62.7775"
+                y2="19.4443"
+                stroke="var(--logo-a-stroke)"
+                stroke-width="9"
+              />
+              <line
+                class="logo-a-leg logo-a-leg--2"
+                pathLength="100"
+                x1="62.8367"
+                y1="19.708"
+                x2="78.8367"
+                y2="58.708"
+                stroke="var(--logo-a-stroke)"
+                stroke-width="9"
+              />
+              <circle class="logo-a-dot logo-a-dot--1" cx="49" cy="56" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+              <circle class="logo-a-dot logo-a-dot--2" cx="63" cy="21" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+              <circle class="logo-a-dot logo-a-dot--3" cx="78" cy="56" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+
+              <!-- Histogram L: red cursor rises pulling bar 1, then bars 2 & 3 rise spontaneously -->
+              <rect class="logo-l-bar logo-l-bar--1" x="164" y="18" width="9" height="43" fill="var(--logo-l-bar1)" />
+              <rect class="logo-l-bar logo-l-bar--2" x="175" y="53" width="9" height="8" fill="var(--logo-l-bar2)" />
+              <rect class="logo-l-bar logo-l-bar--3" x="186" y="50" width="8" height="11" fill="var(--logo-l-bar3)" />
+              <g class="logo-l-cursor">
+                <circle cx="168.5" cy="24.5" r="1" fill="#C53F55" stroke="#963A49" />
+                <circle cx="168.5" cy="13.5" r="1" fill="#C53F55" stroke="#963A49" />
+                <line x1="168.5" y1="14" x2="168.5" y2="24" stroke="#963A49" />
+              </g>
+
+              <!-- EMINES subtitle: fades in last -->
+              <path
+                class="logo-emines"
+                d="M187.305 87V70.2H200.001V73.32H191.169V83.88H200.312V87H187.305ZM190.881 79.992V76.968H198.969V79.992H190.881ZM203.406 87V70.2H206.622L213.774 82.056H212.07L219.102 70.2H222.294L222.342 87H218.694L218.67 75.792H219.342L213.726 85.224H211.974L206.238 75.792H207.054V87H203.406ZM226.328 87V70.2H230.216V87H226.328ZM234.203 87V70.2H237.419L247.331 82.296H245.771V70.2H249.611V87H246.419L236.483 74.904H238.043V87H234.203ZM253.586 87V70.2H266.282V73.32H257.45V83.88H266.594V87H253.586ZM257.162 79.992V76.968H265.25V79.992H257.162ZM275.207 87.288C273.863 87.288 272.575 87.112 271.343 86.76C270.111 86.392 269.119 85.92 268.367 85.344L269.687 82.416C270.407 82.928 271.255 83.352 272.231 83.688C273.223 84.008 274.223 84.168 275.231 84.168C275.999 84.168 276.615 84.096 277.079 83.952C277.559 83.792 277.911 83.576 278.135 83.304C278.359 83.032 278.471 82.72 278.471 82.368C278.471 81.92 278.295 81.568 277.943 81.312C277.591 81.04 277.127 80.824 276.551 80.664C275.975 80.488 275.335 80.328 274.631 80.184C273.943 80.024 273.247 79.832 272.543 79.608C271.855 79.384 271.223 79.096 270.647 78.744C270.071 78.392 269.599 77.928 269.231 77.352C268.879 76.776 268.703 76.04 268.703 75.144C268.703 74.184 268.959 73.312 269.471 72.528C269.999 71.728 270.783 71.096 271.823 70.632C272.879 70.152 274.199 69.912 275.783 69.912C276.839 69.912 277.879 70.04 278.903 70.296C279.927 70.536 280.831 70.904 281.615 71.4L280.415 74.352C279.631 73.904 278.847 73.576 278.063 73.368C277.279 73.144 276.511 73.032 275.759 73.032C275.007 73.032 274.391 73.12 273.911 73.296C273.431 73.472 273.087 73.704 272.879 73.992C272.671 74.264 272.567 74.584 272.567 74.952C272.567 75.384 272.743 75.736 273.095 76.008C273.447 76.264 273.911 76.472 274.487 76.632C275.063 76.792 275.695 76.952 276.383 77.112C277.087 77.272 277.783 77.456 278.471 77.664C279.175 77.872 279.815 78.152 280.391 78.504C280.967 78.856 281.431 79.32 281.783 79.896C282.151 80.472 282.335 81.2 282.335 82.08C282.335 83.024 282.071 83.888 281.543 84.672C281.015 85.456 280.223 86.088 279.167 86.568C278.127 87.048 276.807 87.288 275.207 87.288Z"
+                fill="var(--logo-ink)"
+              />
+            </svg>
+          </div>
+
+          <div class="home-menu-col">
+            <div class="home-utility-row">
+              <div class="lang-dropdown" data-lang-dropdown>
+                <button
+                  type="button"
+                  class="lang-dropdown__trigger"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-label="Changer de langue"
+                >
+                  <span class="lang-dropdown__code" data-lang-code>FR</span>
+                  <svg class="lang-dropdown__chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" aria-hidden="true">
+                    <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                  </svg>
+                </button>
+                <ul class="lang-dropdown__menu" role="listbox" aria-label="Language">
+                  <li>
+                    <button type="button" class="lang-dropdown__option" data-set-lang="fr" role="option">
+                      <span class="lang-dropdown__opt-code">FR</span>
+                      <span>Français</span>
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="lang-dropdown__option" data-set-lang="en" role="option">
+                      <span class="lang-dropdown__opt-code">EN</span>
+                      <span>English</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+
+              <button
+                type="button"
+                class="theme-toggle"
+                data-theme-toggle
+                aria-label="Basculer le thème clair ou sombre"
+                title="Thème clair / sombre"
+              >
+                <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                </svg>
+                <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="8" y="8" width="8" height="8" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <nav class="home-nav" aria-label="Sections principales">
+              <a href="#about" class="home-nav__link" data-nav="about">
+                <span class="home-nav__text" data-i18n="nav.about">Le club</span>
+              </a>
+              <a href="#events" class="home-nav__link" data-nav="events">
+                <span class="home-nav__text" data-i18n="nav.events">Événements</span>
+              </a>
+              <a href="#projects" class="home-nav__link" data-nav="projects">
+                <span class="home-nav__text" data-i18n="nav.projects">Projets</span>
+              </a>
+            </nav>
+
+            <div class="home-socials">
+              <a
+                href="https://www.instagram.com/emines_datalab/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Instagram @emines_datalab"
+                title="Instagram @emines_datalab"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="16.5" y="6.5" width="1.5" height="1.5" fill="currentColor" />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/emines-data/posts/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="LinkedIn DataLab EMINES"
+                title="LinkedIn DataLab EMINES"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 10.5V16.5M8 7.5V7.6M12 16.5V10.5M12 12.8C12 11.4 13 10.5 14.3 10.5C15.5 10.5 16.3 11.3 16.3 12.8V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 2: ABOUT US / À propos (Alternating Contrast Bands)
+         ============================================================ -->
+    <section class="view view--about" id="view-about" data-view="about" hidden aria-labelledby="aboutHeading">
+      <!-- Band 1: Intro Hero (Primary Surface) -->
+      <div class="band band--surface">
+        <div class="band__inner about-hero">
+          <div class="about-hero__content">
+            <h1 class="page-title" id="aboutHeading" data-i18n="about.title">Le club</h1>
+            <p class="about-hero__text" id="aboutDescription"></p>
+
+            <div class="about-contact">
+              <div class="about-contact__mail">
+                <span class="about-contact__icon" aria-hidden="true">
+                  <svg width="24" height="18" viewBox="0 0 26 20" fill="none">
+                    <rect x="0.5" y="0.5" width="25" height="19" fill="#AE87C4" />
+                    <path d="M1.5 2L13 11.2L24.5 2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="square" />
+                  </svg>
+                </span>
+                <a href="mailto:datalab@emines.um6p.ma" class="mono-link mono-link--strong">datalab@emines.um6p.ma</a>
+                <button
+                  type="button"
+                  class="copy-email-btn"
+                  id="copyEmailBtn"
+                  data-i18n-title="about.copyEmailTitle"
+                  title="Copier l'adresse e-mail"
+                  aria-label="Copier l'adresse e-mail"
+                >
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="5.5" y="5.5" width="8.5" height="8.5" stroke="currentColor" stroke-width="1.4" />
+                    <path d="M10.5 5.5V2H2V10.5H5.5" stroke="currentColor" stroke-width="1.4" />
+                  </svg>
+                  <span class="copy-email-btn__feedback" data-i18n="about.copied">Copié</span>
+                </button>
+              </div>
+
+              <span class="about-contact__divider" aria-hidden="true"></span>
+
+              <div class="social-links">
+                <a
+                  href="https://www.instagram.com/emines_datalab/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon-btn"
+                  aria-label="Instagram @emines_datalab"
+                  title="Instagram @emines_datalab"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                    <rect x="16.5" y="6.5" width="1.5" height="1.5" fill="currentColor" />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/emines-data/posts/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon-btn"
+                  aria-label="LinkedIn DataLab EMINES"
+                  title="LinkedIn DataLab EMINES"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M8 10.5V16.5M8 7.5V7.6M12 16.5V10.5M12 12.8C12 11.4 13 10.5 14.3 10.5C15.5 10.5 16.3 11.3 16.3 12.8V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-hero__media">
+            <div class="offset-photo offset-photo--purple">
+              <img
+                src="assets/web/main_club_pic.png"
+                alt="Session pratique DataLab EMINES en amphithéâtre"
+                width="1169"
+                height="720"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 2: Executive Trio (High-Contrast Dark Full-Bleed Band) -->
+      <div class="band band--contrast">
+        <div class="band__inner">
+          <div class="section-head">
+            <h2 class="section-title" id="boardHeading" data-i18n="about.boardTitle">Bureau actuel</h2>
+            <span class="section-term">2026–2027</span>
+          </div>
+
+          <div class="exec-grid" id="execBoardGrid"></div>
+        </div>
+      </div>
+
+      <!-- Band 3: 4 Pôles (Alternating Full-Bleed Bands rendered by app.js) -->
+      <div id="polesContainer"></div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 3: EVENTS / ÉVÉNEMENTS (Interlocking Chevron Rows)
+         ============================================================ -->
+    <section class="view view--events" id="view-events" data-view="events" hidden aria-labelledby="eventsHeading">
+      <div class="band band--surface">
+        <div class="band__inner events-container">
+          <h1 class="page-title events-title" id="eventsHeading" data-i18n="events.title">Événements</h1>
+          <div class="events-list" id="eventsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 4: PROJECTS / PROJETS (Exact Wireframe Vector + Abstract Tiles)
+         ============================================================ -->
+    <section class="view view--projects" id="view-projects" data-view="projects" hidden aria-labelledby="projectsHeading">
+      <div class="projects-grid">
+        <div class="projects-content">
+          <div class="projects-wip">
+            <div class="projects-wip__illustration">
+              <!-- Exact 1:1 vector path from wireframes.drawio.pdf split into animatable parts -->
+              <svg viewBox="-4 -6 118 140" class="projects-wireframe-svg" aria-hidden="true">
+                <!-- Static desk base & chair pedestal -->
+                <path
+                  class="wip-desk"
+                  d="M109.00 129.54 L48.26 129.54 L48.26 63.50 L109.00 63.50 L109.00 129.54 Z"
+                  fill="var(--illus-fill)"
+                  stroke="var(--surface)"
+                  stroke-width="2"
+                />
+                <path
+                  class="wip-chair-base"
+                  d="M44.09 121.08 L27.46 121.08 L27.46 100.76 L19.12 100.76 L19.12 121.08 L2.50 121.08 C0.82 121.08 0.00 121.92 0.00 123.62 L0.00 126.16 C0.00 127.84 0.82 129.54 2.50 129.54 L44.09 129.54 C45.76 129.54 46.59 127.84 46.59 126.16 L46.59 123.62 C46.59 121.92 45.76 121.08 44.09 121.08 Z"
+                  fill="var(--illus-fill)"
+                  stroke="var(--surface)"
+                  stroke-width="2"
+                />
+
+                <!-- Chair seat & backrest -->
+                <path
+                  class="wip-chair-seat"
+                  d="M44.94 90.60 L9.99 90.60 L9.99 40.64 C9.99 38.94 9.14 37.26 7.49 37.26 L4.14 37.26 C2.50 37.26 0.82 38.94 0.82 40.64 L0.82 97.36 C0.82 99.06 2.50 99.90 4.14 99.90 L7.49 99.90 L44.94 99.90 C46.59 99.90 48.26 99.06 48.26 97.36 L48.26 93.98 C48.26 92.28 46.59 90.60 44.94 90.60 Z"
+                  fill="var(--illus-fill)"
+                  stroke="var(--surface)"
+                  stroke-width="2"
+                />
+
+                <!-- Animated person silhouette (torso + articulated arm/hand + head) -->
+                <g class="wip-person">
+                  <!-- Stroked back layer creates clean 2px outer contour -->
+                  <path
+                    class="wip-torso"
+                    d="M36.60 33.86 L34.95 48.26 L34.95 73.66 L47.43 73.66 L47.43 89.74 L11.63 89.74 L11.63 35.56 C11.63 35.56 11.63 31.32 19.12 31.32 L31.61 31.32 C31.61 31.32 34.10 31.32 36.60 33.86 Z"
+                    fill="var(--illus-fill)"
+                    stroke="var(--surface)"
+                    stroke-width="2"
+                  />
+                  <path
+                    class="wip-arm"
+                    d="M34.50 33.60 L36.60 33.86 L63.24 53.34 C64.91 54.18 65.73 55.88 65.73 57.58 C65.73 60.12 63.24 62.66 59.92 62.66 C59.07 62.66 58.24 62.66 57.42 61.80 L34.95 48.26 C26.60 47.00 26.60 35.00 34.50 33.60 Z"
+                    fill="var(--illus-fill)"
+                    stroke="var(--surface)"
+                    stroke-width="2"
+                  />
+                  <!-- Seamless fill front layer hides internal shoulder stroke -->
+                  <path
+                    class="wip-torso"
+                    d="M36.60 33.86 L34.95 48.26 L34.95 73.66 L47.43 73.66 L47.43 89.74 L11.63 89.74 L11.63 35.56 C11.63 35.56 11.63 31.32 19.12 31.32 L31.61 31.32 C31.61 31.32 34.10 31.32 36.60 33.86 Z"
+                    fill="var(--illus-fill)"
+                  />
+                  <path
+                    class="wip-arm"
+                    d="M34.50 33.60 L36.60 33.86 L63.24 53.34 C64.91 54.18 65.73 55.88 65.73 57.58 C65.73 60.12 63.24 62.66 59.92 62.66 C59.07 62.66 58.24 62.66 57.42 61.80 L34.95 48.26 C26.60 47.00 26.60 35.00 34.50 33.60 Z"
+                    fill="var(--illus-fill)"
+                  />
+                  <path
+                    class="wip-head"
+                    d="M39.95 15.24 C39.95 23.70 33.28 30.48 24.97 30.48 C16.63 30.48 10.81 23.70 10.81 15.24 C10.81 6.78 16.63 0.00 24.97 0.00 C33.28 0.00 39.95 6.78 39.95 15.24 Z"
+                    fill="var(--illus-fill)"
+                    stroke="var(--surface)"
+                    stroke-width="2"
+                  />
+                </g>
+
+                <!-- Monitor & stand -->
+                <path
+                  class="wip-monitor-stand"
+                  d="M69.05 55.04 L104.86 55.04 L104.86 62.66 L69.05 62.66 L69.05 55.04 Z"
+                  fill="var(--illus-fill)"
+                  stroke="var(--surface)"
+                  stroke-width="2"
+                />
+                <path
+                  class="wip-monitor"
+                  d="M98.19 33.86 L98.19 55.04 L69.90 55.04 L69.90 26.24 L94.87 29.64 C94.87 29.64 98.19 29.64 98.19 33.86 Z"
+                  fill="var(--illus-fill)"
+                  stroke="var(--surface)"
+                  stroke-width="2"
+                />
+
+                <!-- Discreet animated code lines & terminal cursor inside monitor -->
+                <g class="wip-screen">
+                  <rect class="wip-code-line wip-code-line--1" x="74.5" y="35.5" width="14.5" height="2.2" fill="var(--surface)" />
+                  <rect class="wip-code-line wip-code-line--2" x="74.5" y="40.5" width="17.5" height="2.2" fill="var(--surface)" />
+                  <rect class="wip-code-line wip-code-line--3" x="74.5" y="45.5" width="10.5" height="2.2" fill="var(--surface)" />
+                  <rect class="wip-cursor" x="86.8" y="45.1" width="2.6" height="3.0" fill="var(--dl-red-light)" />
+                </g>
+
+                <!-- Subtle Swiss geometric data ticks -->
+                <g class="wip-node wip-node--1">
+                  <line x1="55" y1="13" x2="61" y2="13" stroke="var(--dl-purple-dark)" stroke-width="1.6" />
+                  <line x1="58" y1="10" x2="58" y2="16" stroke="var(--dl-purple-dark)" stroke-width="1.6" />
+                </g>
+                <g class="wip-node wip-node--2">
+                  <circle cx="101" cy="14" r="2.2" fill="var(--dl-red-light)" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="projects-wip__copy">
+              <h1 class="projects-wip__title" id="projectsHeading" data-i18n="projects.message">
+                Nos projets sont encore en construction. Ils seront présentés ici très bientôt.
+              </h1>
+              <a href="#home" class="action-link" data-nav="home">
+                <svg class="icon-arrow icon-arrow--left" width="16" height="14" viewBox="0 0 16 14" fill="none" aria-hidden="true">
+                  <path class="icon-arrow__shaft" d="M14.5 7H2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                  <path class="icon-arrow__head" d="M7 2L2 7L7 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+                <span data-i18n="projects.return">Retour à la page principale</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bold Abstract Flat Color Tiles (Swiss Editorial Accent) -->
+        <aside class="abstract-tiles" aria-hidden="true">
+          <div class="tile tile--purple"></div>
+          <div class="tile tile--red-light"></div>
+          <div class="tile tile--light"></div>
+          <div class="tile tile--red-dark"></div>
+          <div class="tile tile--black"></div>
+          <div class="tile tile--purple-dark"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       EVENT DETAIL MODAL (Chamfered Card + Solid Purple Offset Shadow)
+       ============================================================ -->
+  <div
+    class="popup-overlay"
+    id="eventModalOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="event-modal-wrap">
+      <div class="event-modal__shadow" aria-hidden="true"></div>
+
+      <article class="event-modal">
+        <button
+          type="button"
+          class="event-modal__close"
+          id="modalCloseBtn"
+          aria-label="Fermer les détails de l'événement"
+        >
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2 2L16 16M16 2L2 16" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" />
+          </svg>
+        </button>
+
+        <div class="event-modal__grid">
+          <div class="event-modal__info">
+            <h2 class="event-modal__title" id="modalTitle"></h2>
+            <p class="event-modal__date" id="modalDate"></p>
+            <p class="event-modal__description" id="modalDescription"></p>
+          </div>
+
+          <div class="event-modal__gallery">
+            <div class="gallery-stage">
+              <img id="galleryMainImg" src="" alt="" class="gallery-stage__img" />
+              <button type="button" class="gallery-nav gallery-nav--prev" id="galleryPrevBtn" aria-label="Photo précédente">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+                </svg>
+              </button>
+              <button type="button" class="gallery-nav gallery-nav--next" id="galleryNextBtn" aria-label="Photo suivante">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+            <div class="gallery-thumbs" id="galleryThumbs" role="group" aria-label="Galerie photo"></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
