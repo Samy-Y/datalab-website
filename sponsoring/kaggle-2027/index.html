@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dossier de sponsoring : UM6P Kaggle Competition 2027</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta
+    name="description"
+    content="Dossier de sponsoring pour la 2e édition de l'UM6P Kaggle Competition organisée par le club DataLab de l'EMINES."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="../../assets/misc/datalab_letter_a.svg" />
+
+  <!-- Apply saved theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('datalab_theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Brand Typography (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:ital,wght@0,200;0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="./sponso.css" />
+</head>
+<body class="sponso-page">
+  <script>
+    (function () {
+      try {
+        var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!rm) document.body.classList.add('is-intro-locking');
+      } catch (e) {}
+    })();
+  </script>
+  <!-- Floating Top-Left Utility Controls (no permanent header / no permanent logo) -->
+  <div class="sp-floating-utils" id="spUtils">
+    <div class="lang-dropdown" data-lang-dropdown>
+      <button
+        type="button"
+        class="lang-dropdown__trigger"
+        aria-haspopup="listbox"
+        aria-expanded="false"
+        aria-label="Changer de langue"
+      >
+        <span class="lang-dropdown__code" data-lang-code>FR</span>
+        <svg class="lang-dropdown__chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" aria-hidden="true">
+          <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <ul class="lang-dropdown__menu" role="listbox" aria-label="Language">
+        <li>
+          <button type="button" class="lang-dropdown__option" data-set-lang="fr" role="option">
+            <span class="lang-dropdown__opt-code">FR</span>
+            <span>Français</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="lang-dropdown__option" data-set-lang="en" role="option">
+            <span class="lang-dropdown__opt-code">EN</span>
+            <span>English</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <button
+      type="button"
+      class="theme-toggle"
+      data-theme-toggle
+      aria-label="Basculer le thème clair ou sombre"
+      title="Thème clair / sombre"
+    >
+      <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      </svg>
+      <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="8" y="8" width="8" height="8" stroke="currentColor" stroke-width="1.8" />
+        <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      </svg>
+    </button>
+
+    <button
+      type="button"
+      class="print-btn"
+      id="printDossierBtn"
+      aria-label="Exporter ou imprimer en PDF"
+      title="Exporter ou imprimer en PDF"
+    >
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path class="print-btn__arrow" d="M12 4V15M12 15L7.5 10.5M12 15L16.5 10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" />
+        <path d="M4 17V20H20V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      </svg>
+    </button>
+  </div>
+
+  <main>
+    <!-- Band 1: Animated DataLab Logo + Typographic Hero + Classic Key Facts Icon Grid -->
+    <section class="sp-band sp-band--hero" id="top">
+      <div class="sp-container">
+        <div class="sp-hero__header">
+          <a href="https://datalab.txt.ma/" class="sp-hero__logo-link" aria-label="DataLab EMINES">
+            <svg
+              id="sponsoLogoSvg"
+              class="sp-logo-svg"
+              viewBox="0 0 283 93"
+              width="256"
+              height="84"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="DataLab EMINES"
+            >
+              <defs>
+                <clipPath id="sp-clip-d" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M2.816 61V18.248H16.896C20.3947 18.248 23.6373 18.6107 26.624 19.336C29.6533 20.0187 32.2773 21.192 34.496 22.856C36.7573 24.4773 38.5067 26.6747 39.744 29.448C41.024 32.1787 41.664 35.5707 41.664 39.624C41.664 43.72 41.024 47.1333 39.744 49.864C38.5067 52.5947 36.7573 54.792 34.496 56.456C32.2773 58.0773 29.6533 59.2507 26.624 59.976C23.6373 60.6587 20.3947 61 16.896 61H2.816ZM12.928 52.488H17.088C18.9227 52.488 20.672 52.3387 22.336 52.04C24.0427 51.7413 25.5573 51.1653 26.88 50.312C28.2453 49.416 29.312 48.1147 30.08 46.408C30.848 44.7013 31.232 42.44 31.232 39.624C31.232 36.808 30.848 34.5467 30.08 32.84C29.312 31.0907 28.2453 29.7893 26.88 28.936C25.5573 28.04 24.0427 27.4427 22.336 27.144C20.672 26.8027 18.9227 26.632 17.088 26.632H12.928V52.488Z" />
+                </clipPath>
+                <clipPath id="sp-clip-t" clipPathUnits="userSpaceOnUse">
+                  <path d="M96.095 61V27.144H82.335V18.248H119.903V27.144H106.143V61H96.095Z" />
+                </clipPath>
+                <clipPath id="sp-clip-a2" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M116.945 61L133.137 18.248H144.273L160.465 61H149.457L146.897 53.384H130.513L127.953 61H116.945ZM133.265 45.192H144.145L138.641 28.936L133.265 45.192Z" />
+                </clipPath>
+                <clipPath id="sp-clip-a3" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M197.32 61L213.512 18.248H224.648L240.84 61H229.832L227.272 53.384H210.888L208.328 61H197.32ZM213.64 45.192H224.52L219.016 28.936L213.64 45.192Z" />
+                </clipPath>
+                <clipPath id="sp-clip-b" clipPathUnits="userSpaceOnUse">
+                  <path clip-rule="evenodd" d="M244.004 61V18.248H262.692C265.806 18.248 268.58 18.568 271.012 19.208C273.444 19.8053 275.364 20.9147 276.772 22.536C278.222 24.1147 278.948 26.3973 278.948 29.384C278.948 31.3467 278.5 33.0747 277.604 34.568C276.75 36.0613 275.513 37.2987 273.892 38.28C275.897 38.9627 277.518 40.072 278.756 41.608C280.036 43.144 280.676 45.2133 280.676 47.816C280.676 51.016 279.95 53.576 278.5 55.496C277.092 57.416 275.086 58.824 272.484 59.72C269.881 60.5733 266.852 61 263.396 61H244.004ZM254.116 35.144H263.012C264.718 35.144 266.041 34.76 266.98 33.992C267.961 33.1813 268.452 32.1147 268.452 30.792C268.452 29.4267 267.961 28.3813 266.98 27.656C266.041 26.888 264.718 26.504 263.012 26.504H254.116V35.144ZM254.116 52.616H263.46C265.636 52.616 267.257 52.1893 268.324 51.336C269.433 50.44 269.988 49.2453 269.988 47.752C269.988 46.2587 269.433 45.0853 268.324 44.232C267.257 43.3787 265.636 42.952 263.46 42.952H254.116V52.616Z" />
+                </clipPath>
+              </defs>
+
+              <g clip-path="url(#sp-clip-d)">
+                <path class="logo-draw logo-draw--d" pathLength="100" d="M7.8 63 L7.8 22.5 C25.5 22.5 37.2 24 37.2 39.6 C37.2 55.2 25.5 56.8 5 56.8" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="logo-solid logo-solid--d" fill-rule="evenodd" d="M2.816 61V18.248H16.896C20.3947 18.248 23.6373 18.6107 26.624 19.336C29.6533 20.0187 32.2773 21.192 34.496 22.856C36.7573 24.4773 38.5067 26.6747 39.744 29.448C41.024 32.1787 41.664 35.5707 41.664 39.624C41.664 43.72 41.024 47.1333 39.744 49.864C38.5067 52.5947 36.7573 54.792 34.496 56.456C32.2773 58.0773 29.6533 59.2507 26.624 59.976C23.6373 60.6587 20.3947 61 16.896 61H2.816ZM12.928 52.488H17.088C18.9227 52.488 20.672 52.3387 22.336 52.04C24.0427 51.7413 25.5573 51.1653 26.88 50.312C28.2453 49.416 29.312 48.1147 30.08 46.408C30.848 44.7013 31.232 42.44 31.232 39.624C31.232 36.808 30.848 34.5467 30.08 32.84C29.312 31.0907 28.2453 29.7893 26.88 28.936C25.5573 28.04 24.0427 27.4427 22.336 27.144C20.672 26.8027 18.9227 26.632 17.088 26.632H12.928V52.488Z" fill="var(--logo-ink)" />
+              </g>
+              <g clip-path="url(#sp-clip-t)">
+                <path class="logo-draw logo-draw--t1" pathLength="100" d="M79 22.7 C93 21.6 107 23.8 123 22.7" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" />
+                <path class="logo-draw logo-draw--t2" pathLength="100" d="M101.1 21 C100.2 35 102 48 101.1 63" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" />
+                <path class="logo-solid logo-solid--t" d="M96.095 61V27.144H82.335V18.248H119.903V27.144H106.143V61H96.095Z" fill="var(--logo-ink)" />
+              </g>
+              <g clip-path="url(#sp-clip-a2)">
+                <path class="logo-draw logo-draw--a2" pathLength="100" d="M121.5 63 C127.5 44 133.5 26 138.7 19.5 C144 26 150 44 156 63" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="logo-draw logo-draw--a2bar" pathLength="100" d="M128 49.3 Q138.7 48.2 149.5 49.3" stroke="var(--logo-ink)" stroke-width="14" stroke-linecap="round" />
+                <path class="logo-solid logo-solid--a2" fill-rule="evenodd" d="M116.945 61L133.137 18.248H144.273L160.465 61H149.457L146.897 53.384H130.513L127.953 61H116.945ZM133.265 45.192H144.145L138.641 28.936L133.265 45.192Z" fill="var(--logo-ink)" />
+              </g>
+              <g clip-path="url(#sp-clip-a3)">
+                <path class="logo-draw logo-draw--a3" pathLength="100" d="M201.9 63 C207.9 44 213.9 26 219.1 19.5 C224.4 26 230.4 44 236.4 63" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="logo-draw logo-draw--a3bar" pathLength="100" d="M208.4 49.3 Q219.1 48.2 229.9 49.3" stroke="var(--logo-ink)" stroke-width="14" stroke-linecap="round" />
+                <path class="logo-solid logo-solid--a3" fill-rule="evenodd" d="M197.32 61L213.512 18.248H224.648L240.84 61H229.832L227.272 53.384H210.888L208.328 61H197.32ZM213.64 45.192H224.52L219.016 28.936L213.64 45.192Z" fill="var(--logo-ink)" />
+              </g>
+              <g clip-path="url(#sp-clip-b)">
+                <path class="logo-draw logo-draw--b1" pathLength="100" d="M249.1 17.5 C248.4 33 249.8 47 249.1 63" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" />
+                <path class="logo-draw logo-draw--b2" pathLength="100" d="M248 22.3 C266.5 22.3 274.5 23.6 274.5 30.8 C274.5 37.6 265 39.0 249 39.0 C267.5 39.0 276.2 41.2 276.2 47.8 C276.2 55.2 267 56.8 247 56.8" stroke="var(--logo-ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="logo-solid logo-solid--b" fill-rule="evenodd" d="M244.004 61V18.248H262.692C265.806 18.248 268.58 18.568 271.012 19.208C273.444 19.8053 275.364 20.9147 276.772 22.536C278.222 24.1147 278.948 26.3973 278.948 29.384C278.948 31.3467 278.5 33.0747 277.604 34.568C276.75 36.0613 275.513 37.2987 273.892 38.28C275.897 38.9627 277.518 40.072 278.756 41.608C280.036 43.144 280.676 45.2133 280.676 47.816C280.676 51.016 279.95 53.576 278.5 55.496C277.092 57.416 275.086 58.824 272.484 59.72C269.881 60.5733 266.852 61 263.396 61H244.004ZM254.116 35.144H263.012C264.718 35.144 266.041 34.76 266.98 33.992C267.961 33.1813 268.452 32.1147 268.452 30.792C268.452 29.4267 267.961 28.3813 266.98 27.656C266.041 26.888 264.718 26.504 263.012 26.504H254.116V35.144ZM254.116 52.616H263.46C265.636 52.616 267.257 52.1893 268.324 51.336C269.433 50.44 269.988 49.2453 269.988 47.752C269.988 46.2587 269.433 45.0853 268.324 44.232C267.257 43.3787 265.636 42.952 263.46 42.952H254.116V52.616Z" fill="var(--logo-ink)" />
+              </g>
+
+              <line class="logo-a-leg logo-a-leg--1" pathLength="100" x1="48.7775" y1="57.4443" x2="62.7775" y2="19.4443" stroke="var(--logo-a-stroke)" stroke-width="9" />
+              <line class="logo-a-leg logo-a-leg--2" pathLength="100" x1="62.8367" y1="19.708" x2="78.8367" y2="58.708" stroke="var(--logo-a-stroke)" stroke-width="9" />
+              <circle class="logo-a-dot logo-a-dot--1" cx="49" cy="56" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+              <circle class="logo-a-dot logo-a-dot--2" cx="63" cy="21" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+              <circle class="logo-a-dot logo-a-dot--3" cx="78" cy="56" r="5" fill="#AE87C4" stroke="var(--logo-a-stroke)" stroke-width="2" />
+
+              <rect class="logo-l-bar logo-l-bar--1" x="164" y="18" width="9" height="43" fill="var(--logo-l-bar1)" />
+              <rect class="logo-l-bar logo-l-bar--2" x="175" y="53" width="9" height="8" fill="var(--logo-l-bar2)" />
+              <rect class="logo-l-bar logo-l-bar--3" x="186" y="50" width="8" height="11" fill="var(--logo-l-bar3)" />
+              <g class="logo-l-cursor">
+                <circle cx="168.5" cy="24.5" r="1" fill="#C53F55" stroke="#963A49" />
+                <circle cx="168.5" cy="13.5" r="1" fill="#C53F55" stroke="#963A49" />
+                <line x1="168.5" y1="14" x2="168.5" y2="24" stroke="#963A49" />
+              </g>
+
+              <path class="logo-emines" d="M187.305 87V70.2H200.001V73.32H191.169V83.88H200.312V87H187.305ZM190.881 79.992V76.968H198.969V79.992H190.881ZM203.406 87V70.2H206.622L213.774 82.056H212.07L219.102 70.2H222.294L222.342 87H218.694L218.67 75.792H219.342L213.726 85.224H211.974L206.238 75.792H207.054V87H203.406ZM226.328 87V70.2H230.216V87H226.328ZM234.203 87V70.2H237.419L247.331 82.296H245.771V70.2H249.611V87H246.419L236.483 74.904H238.043V87H234.203ZM253.586 87V70.2H266.282V73.32H257.45V83.88H266.594V87H253.586ZM257.162 79.992V76.968H265.25V79.992H257.162ZM275.207 87.288C273.863 87.288 272.575 87.112 271.343 86.76C270.111 86.392 269.119 85.92 268.367 85.344L269.687 82.416C270.407 82.928 271.255 83.352 272.231 83.688C273.223 84.008 274.223 84.168 275.231 84.168C275.999 84.168 276.615 84.096 277.079 83.952C277.559 83.792 277.911 83.576 278.135 83.304C278.359 83.032 278.471 82.72 278.471 82.368C278.471 81.92 278.295 81.568 277.943 81.312C277.591 81.04 277.127 80.824 276.551 80.664C275.975 80.488 275.335 80.328 274.631 80.184C273.943 80.024 273.247 79.832 272.543 79.608C271.855 79.384 271.223 79.096 270.647 78.744C270.071 78.392 269.599 77.928 269.231 77.352C268.879 76.776 268.703 76.04 268.703 75.144C268.703 74.184 268.959 73.312 269.471 72.528C269.999 71.728 270.783 71.096 271.823 70.632C272.879 70.152 274.199 69.912 275.783 69.912C276.839 69.912 277.879 70.04 278.903 70.296C279.927 70.536 280.831 70.904 281.615 71.4L280.415 74.352C279.631 73.904 278.847 73.576 278.063 73.368C277.279 73.144 276.511 73.032 275.759 73.032C275.007 73.032 274.391 73.12 273.911 73.296C273.431 73.472 273.087 73.704 272.879 73.992C272.671 74.264 272.567 74.584 272.567 74.952C272.567 75.384 272.743 75.736 273.095 76.008C273.447 76.264 273.911 76.472 274.487 76.632C275.063 76.792 275.695 76.952 276.383 77.112C277.087 77.272 277.783 77.456 278.471 77.664C279.175 77.872 279.815 78.152 280.391 78.504C280.967 78.856 281.431 79.32 281.783 79.896C282.151 80.472 282.335 81.2 282.335 82.08C282.335 83.024 282.071 83.888 281.543 84.672C281.015 85.456 280.223 86.088 279.167 86.568C278.127 87.048 276.807 87.288 275.207 87.288Z" fill="var(--logo-ink)" />
+            </svg>
+          </a>
+
+          <h1 class="sp-hero__title">
+            <span class="sp-title-um6p">UM6P</span> <span class="sp-title-rest">Kaggle Competition</span>
+          </h1>
+          <p class="sp-hero__subtitle">
+            <span data-i18n="hero.sub_num">2</span><sup data-i18n="hero.sub_sup">e</sup><span data-i18n="hero.sub_rest"> édition · Sprint Data &amp; IA 24h</span>
+          </p>
+          <p class="sp-hero__lead">
+            <span data-i18n="hero.lead_prefix">Organisée par le club DataLab de l'EMINES à l'Université Mohammed VI Polytechnique (UM6P), cette </span><strong>Kaggle Community Competition</strong><span data-i18n="hero.lead_suffix"> réunit les étudiants du campus pour un sprint de 24 heures en science des données et intelligence artificielle.</span>
+          </p>
+          <p class="sp-hero__explainer" data-i18n="hero.explainer">Hébergée sur Kaggle, la plateforme internationale de défis data, l'épreuve invite chaque équipe à créer des modèles prédictifs à partir d'un jeu de données réel, avec un classement automatique en direct.</p>
+        </div>
+
+        <div class="sp-facts">
+          <div class="sp-fact">
+            <svg class="sp-fact__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect class="draw-stroke" x="3" y="5" width="18" height="16" stroke="currentColor" stroke-width="1.6" />
+              <path class="draw-stroke" d="M3 10H21M8 2V6M16 2V6" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+            <span class="sp-fact__label" data-i18n="fact.date_label">Dates</span>
+            <span class="sp-fact__value" data-i18n="fact.date_val">30–31 jan. 2027</span>
+            <span class="sp-fact__detail" data-i18n="fact.date_detail">Sam. 08h30 – Dim. 13h00</span>
+          </div>
+
+          <div class="sp-fact">
+            <svg class="sp-fact__icon sp-clock-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.6" />
+              <line class="sp-clock__hour" x1="12" y1="12" x2="16.2" y2="12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              <line class="sp-clock__minute" x1="12" y1="12" x2="12" y2="6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              <rect x="11" y="11" width="2" height="2" fill="currentColor" />
+            </svg>
+            <span class="sp-fact__label" data-i18n="fact.format_label">Format</span>
+            <span class="sp-fact__value" data-i18n="fact.format_val">Sprint 24h</span>
+            <span class="sp-fact__detail" data-i18n="fact.format_detail">Présentiel à l'EMINES ou en ligne</span>
+          </div>
+
+          <div class="sp-fact">
+            <svg class="sp-fact__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle class="draw-stroke" cx="9" cy="7.5" r="3" stroke="currentColor" stroke-width="1.6" />
+              <path class="draw-stroke" d="M3 20V17.5C3 14.8 5.7 13 9 13C12.3 13 15 14.8 15 17.5V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              <circle class="draw-stroke" cx="16.5" cy="9" r="2.3" stroke="currentColor" stroke-width="1.6" />
+              <path class="draw-stroke" d="M16.5 14C19 14 21 15.5 21 17.7V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+            <span class="sp-fact__label" data-i18n="fact.audience_label">Participants</span>
+            <span class="sp-fact__value" data-i18n="fact.audience_val">~100 attendus</span>
+            <span class="sp-fact__detail">
+              <span data-i18n="fact.audience_detail1">Équipes de 2 à 4</span><br />
+              <span data-i18n="fact.audience_detail2">UM6P uniquement</span>
+            </span>
+          </div>
+
+          <div class="sp-fact">
+            <svg class="sp-fact__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path class="draw-stroke" d="M4 20V12H8V20M10 20V5H14V20M16 20V9H20V20M2 20H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+            <span class="sp-fact__label" data-i18n="fact.prize_label">Cash prizes</span>
+            <span class="sp-fact__value" data-i18n="fact.prize_val">6 000 DH</span>
+            <span class="sp-fact__detail" data-i18n="fact.prize_detail">3 000 / 2 000 / 1 000 DH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 2: Dark Contrast - Format, Dual Leaderboard Scene & Open Schools List -->
+    <section class="sp-band sp-band--contrast" id="format">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="format.title">Format &amp; évaluation</h2>
+        </div>
+
+        <div class="sp-format__grid">
+          <div data-reveal>
+            <p class="sp-format__lead" data-i18n="format.lead">Un sprint continu de 24 heures suivi d'une finale en présentiel à l'EMINES.</p>
+            <p class="sp-format__body" data-i18n="format.body1">Les soumissions sont évaluées automatiquement tout au long de l'épreuve sur un Public Leaderboard visible et un Private Leaderboard masqué jusqu'à la clôture stricte.</p>
+            <p class="sp-format__body" data-i18n="format.body2">Les 5 meilleures équipes du Private Leaderboard accèdent à la finale. Le classement final repose à parts égales (50 %) sur le score Private Leaderboard et à 50 % sur l'évaluation du jury après soutenance (méthodologie, reproductibilité, qualité).</p>
+
+            <!-- Compact 50/50 Evaluation Split Schematic directly under matching paragraph -->
+            <div class="sp-split-eval" data-reveal>
+              <div class="sp-split-eval__head">
+                <span class="sp-split-eval__title" data-i18n="eval.title">Classement final · Top 5</span>
+              </div>
+              <div class="sp-split-bar" role="img" aria-label="50% Private Leaderboard et 50% évaluation du jury">
+                <div class="sp-split-bar__half sp-split-bar__half--lb">
+                  <span class="sp-split-bar__pct">50 %</span>
+                  <span class="sp-split-bar__name" data-i18n="eval.lb_name">Private Leaderboard</span>
+                </div>
+                <div class="sp-split-bar__half sp-split-bar__half--jury">
+                  <span class="sp-split-bar__pct">50 %</span>
+                  <span class="sp-split-bar__name" data-i18n="eval.jury_name">Évaluation du jury</span>
+                </div>
+              </div>
+              <div class="sp-split-legend">
+                <div class="sp-split-legend__item">
+                  <span class="sp-split-legend__swatch sp-split-legend__swatch--lb" aria-hidden="true"></span>
+                  <span data-i18n="eval.lb_desc">Score masqué jusqu'à la clôture (24h).</span>
+                </div>
+                <div class="sp-split-legend__item">
+                  <span class="sp-split-legend__swatch sp-split-legend__swatch--jury" aria-hidden="true"></span>
+                  <span data-i18n="eval.jury_desc">Pitch : méthodologie, reproductibilité, qualité.</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="sp-format__note" data-i18n="format.note">Aucune thématique spécifique n'est figée à ce stade.</p>
+          </div>
+
+          <div class="sp-scene-wrap" data-reveal>
+            <!-- Decorative vector scene: lighter Public LB + darker Private LB behind foreground coder silhouettes -->
+            <svg
+              id="formatSceneSvg"
+              class="sp-scene-svg"
+              viewBox="0 0 500 326"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Deux classements simplifiés Public et Private animés derrière deux silhouettes travaillant sur ordinateur"
+            >
+              <!-- Lighter background panel (no text labels) -->
+              <g>
+                <rect x="34" y="14" width="212" height="166" fill="#322B3D" stroke="#AE87C4" stroke-width="1.5" />
+                <rect x="34" y="14" width="212" height="28" fill="#AE87C4" />
+                <rect x="48" y="25" width="44" height="6" fill="#272727" />
+                <rect x="214" y="25" width="18" height="6" fill="#513164" />
+
+                <!-- 5 animated rank rows (22px vertical pitch, fully visible above coders) -->
+                <g class="lb-row-pub--1">
+                  <rect x="48" y="54" width="18" height="12" fill="#E3C8F3" />
+                  <rect x="72" y="54" width="150" height="12" fill="#E3C8F3" fill-opacity="0.9" />
+                </g>
+                <g class="lb-row-pub--2">
+                  <rect x="48" y="76" width="18" height="12" fill="#FFFFFF" />
+                  <rect x="72" y="76" width="132" height="12" fill="#FFFFFF" fill-opacity="0.72" />
+                </g>
+                <g class="lb-row-pub--3">
+                  <rect x="48" y="98" width="18" height="12" fill="#C53F55" />
+                  <rect x="72" y="98" width="116" height="12" fill="#AE87C4" fill-opacity="0.72" />
+                </g>
+                <g class="lb-row-pub--4">
+                  <rect x="48" y="120" width="18" height="12" fill="#AE87C4" />
+                  <rect x="72" y="120" width="96" height="12" fill="#E3C8F3" fill-opacity="0.52" />
+                </g>
+                <g class="lb-row-pub--5">
+                  <rect x="48" y="142" width="18" height="12" fill="#7625A4" />
+                  <rect x="72" y="142" width="76" height="12" fill="#AE87C4" fill-opacity="0.38" />
+                </g>
+              </g>
+
+              <!-- Subtle dashed link between Public & Private -->
+              <line x1="246" y1="68" x2="266" y2="68" stroke="#E3C8F3" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.55" />
+
+              <!-- Darker offset panel with solid hard shadow (no text labels) -->
+              <g>
+                <rect x="274" y="30" width="204" height="166" fill="#0F0E12" />
+                <rect x="266" y="22" width="204" height="166" fill="#1F1B26" stroke="#513164" stroke-width="1.5" />
+                <rect x="266" y="22" width="204" height="28" fill="#513164" />
+                <rect x="280" y="33" width="44" height="6" fill="#E3C8F3" />
+                <!-- Tiny red cutoff mark -->
+                <rect x="442" y="31" width="12" height="10" fill="#C53F55" />
+
+                <!-- 5 independently animated rank rows -->
+                <g class="lb-row-priv--1">
+                  <rect x="280" y="62" width="18" height="12" fill="#7625A4" />
+                  <rect x="304" y="62" width="142" height="12" fill="#AE87C4" fill-opacity="0.72" />
+                </g>
+                <g class="lb-row-priv--2">
+                  <rect x="280" y="84" width="18" height="12" fill="#C53F55" />
+                  <rect x="304" y="84" width="124" height="12" fill="#E3C8F3" fill-opacity="0.62" />
+                </g>
+                <g class="lb-row-priv--3">
+                  <rect x="280" y="106" width="18" height="12" fill="#E3C8F3" />
+                  <rect x="304" y="106" width="110" height="12" fill="#FFFFFF" fill-opacity="0.52" />
+                </g>
+                <g class="lb-row-priv--4">
+                  <rect x="280" y="128" width="18" height="12" fill="#AE87C4" />
+                  <rect x="304" y="128" width="88" height="12" fill="#7625A4" fill-opacity="0.7" />
+                </g>
+                <g class="lb-row-priv--5">
+                  <rect x="280" y="150" width="18" height="12" fill="#513164" stroke="#AE87C4" stroke-width="1" />
+                  <rect x="304" y="150" width="70" height="12" fill="#513164" fill-opacity="0.9" />
+                </g>
+              </g>
+
+              <!-- Minimal floating Swiss geometric ticks -->
+              <g class="scene-tick--1">
+                <line x1="252" y1="10" x2="262" y2="10" stroke="#E3C8F3" stroke-width="1.6" />
+                <line x1="257" y1="5" x2="257" y2="15" stroke="#E3C8F3" stroke-width="1.6" />
+              </g>
+              <g class="scene-tick--2">
+                <rect x="14" y="92" width="6" height="6" fill="#C53F55" />
+              </g>
+
+              <!-- Foreground Desk Plane -->
+              <rect x="0" y="282" width="500" height="44" fill="#17161A" />
+              <line x1="0" y1="282" x2="500" y2="282" stroke="#513164" stroke-width="2" />
+
+              <!-- Foreground Left Coder Silhouette + Laptop (double-layer seamless shoulder like Projects SVG) -->
+              <g>
+                <rect x="52" y="220" width="12" height="62" fill="#513164" stroke="#17161A" stroke-width="2" />
+                <!-- Outer contour layer -->
+                <path d="M72 220 C72 212 84 210 96 210 C108 210 116 214 118 226 L114 282 L68 282 Z" fill="#E3C8F3" stroke="#17161A" stroke-width="2" />
+                <path class="coder-arm--left" d="M104 222 L154 260 C157 263 156 270 150 272 C146 273 142 272 139 269 L98 236 Z" fill="#E3C8F3" stroke="#17161A" stroke-width="2" />
+                <!-- Seamless inner fill layer hides internal shoulder stroke -->
+                <path d="M72 220 C72 212 84 210 96 210 C108 210 116 214 118 226 L114 282 L68 282 Z" fill="#E3C8F3" />
+                <path class="coder-arm--left" d="M104 222 L154 260 C157 263 156 270 150 272 C146 273 142 272 139 269 L98 236 Z" fill="#E3C8F3" />
+                <circle class="coder-head--left" cx="96" cy="190" r="18" fill="#E3C8F3" stroke="#17161A" stroke-width="2" />
+                <!-- Left laptop / 3-4 monitor with code lines & blinking red cursor -->
+                <rect x="148" y="274" width="60" height="8" fill="#AE87C4" stroke="#17161A" stroke-width="2" />
+                <polygon points="184,274 188,236 220,240 216,274" fill="#AE87C4" stroke="#17161A" stroke-width="2" />
+                <rect x="193" y="246" width="16" height="2.4" fill="#17161A" />
+                <rect x="193" y="252" width="20" height="2.4" fill="#17161A" />
+                <rect x="193" y="258" width="11" height="2.4" fill="#17161A" />
+                <rect class="coder-cursor" x="206" y="257.5" width="3.5" height="3.4" fill="#C53F55" />
+              </g>
+
+              <!-- Foreground Right Coder Silhouette + Laptop -->
+              <g>
+                <rect x="436" y="216" width="12" height="66" fill="#513164" stroke="#17161A" stroke-width="2" />
+                <!-- Outer contour layer -->
+                <path d="M426 216 C426 208 414 205 400 205 C387 205 378 210 376 224 L380 282 L430 282 Z" fill="#AE87C4" stroke="#17161A" stroke-width="2" />
+                <path class="coder-arm--right" d="M388 218 L342 259 C338 262 340 269 346 271 C350 272 354 271 358 268 L396 232 Z" fill="#AE87C4" stroke="#17161A" stroke-width="2" />
+                <!-- Seamless inner fill layer -->
+                <path d="M426 216 C426 208 414 205 400 205 C387 205 378 210 376 224 L380 282 L430 282 Z" fill="#AE87C4" />
+                <path class="coder-arm--right" d="M388 218 L342 259 C338 262 340 269 346 271 C350 272 354 271 358 268 L396 232 Z" fill="#AE87C4" />
+                <circle class="coder-head--right" cx="396" cy="184" r="19" fill="#AE87C4" stroke="#17161A" stroke-width="2" />
+                <!-- Right laptop / 3-4 monitor with code lines & blinking red cursor -->
+                <rect x="284" y="274" width="60" height="8" fill="#E3C8F3" stroke="#17161A" stroke-width="2" />
+                <polygon points="310,274 306,236 274,240 278,274" fill="#E3C8F3" stroke="#17161A" stroke-width="2" />
+                <rect x="281" y="246" width="18" height="2.4" fill="#17161A" />
+                <rect x="281" y="252" width="14" height="2.4" fill="#17161A" />
+                <rect x="281" y="258" width="9" height="2.4" fill="#17161A" />
+                <rect class="coder-cursor" x="292" y="257.5" width="3.5" height="3.4" fill="#C53F55" />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="sp-schools__grid" data-reveal>
+          <div class="sp-frame sp-frame--offset-contrast">
+            <img
+              src="../../assets/web/sponso/sprint_lab_1337.jpg"
+              alt="Salle informatique 1337 UM6P"
+              width="1360"
+              height="765"
+              loading="lazy"
+            />
+          </div>
+
+          <div>
+            <h3 class="sp-schools__heading" data-i18n="schools.title">Écoles UM6P</h3>
+            <p class="sp-schools__intro" data-i18n="schools.intro">La compétition est ouverte à l'ensemble des écoles et entités de l'UM6P, dont par exemple :</p>
+            <ul class="sp-schools__list">
+              <li>
+                <a href="https://www.emines-ingenieur.org/" target="_blank" rel="noopener noreferrer" class="sp-school-link">
+                  <span class="sp-school-link__info">
+                    <span class="sp-school-link__abbr">EMINES</span>
+                    <span class="sp-school-link__full" data-i18n="school.emines">School of Industrial Management</span>
+                  </span>
+                  <svg class="icon-arrow icon-arrow--diag" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M3 11L11 3M5 3H11V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://cc.um6p.ma/" target="_blank" rel="noopener noreferrer" class="sp-school-link">
+                  <span class="sp-school-link__info">
+                    <span class="sp-school-link__abbr">CC</span>
+                    <span class="sp-school-link__full" data-i18n="school.cc">College of Computing</span>
+                  </span>
+                  <svg class="icon-arrow icon-arrow--diag" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M3 11L11 3M5 3H11V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://1337.ma/" target="_blank" rel="noopener noreferrer" class="sp-school-link">
+                  <span class="sp-school-link__info">
+                    <span class="sp-school-link__abbr">1337</span>
+                    <span class="sp-school-link__full" data-i18n="school.1337">École d'informatique et de programmation</span>
+                  </span>
+                  <svg class="icon-arrow icon-arrow--diag" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M3 11L11 3M5 3H11V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://sase.um6p.ma/" target="_blank" rel="noopener noreferrer" class="sp-school-link">
+                  <span class="sp-school-link__info">
+                    <span class="sp-school-link__abbr">SASE</span>
+                    <span class="sp-school-link__full" data-i18n="school.sase">School of Applied Sciences and Engineering</span>
+                  </span>
+                  <svg class="icon-arrow icon-arrow--diag" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M3 11L11 3M5 3H11V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <p class="sp-schools__more" data-i18n="schools.more">Ainsi que d'autres écoles et programmes du campus UM6P.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: 2-Day Architectural Timeline (no logistics note) -->
+    <section class="sp-band" id="schedule">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="schedule.title">Planning prévisionnel</h2>
+          <span class="sp-section-aside" data-i18n="schedule.aside">EMINES, UM6P Benguerir</span>
+        </div>
+
+        <div class="sp-schedule__grid" data-reveal>
+          <div>
+            <div class="sp-day__head">
+              <span class="sp-day__tag" data-i18n="schedule.d1_tag">Jour 1</span>
+              <span class="sp-day__date" data-i18n="schedule.d1_date">Samedi 30 jan. 2027</span>
+            </div>
+            <ul class="sp-timeline">
+              <li class="sp-slot">
+                <span class="sp-slot__time">08h30 – 09h30</span>
+                <span class="sp-slot__phase" data-i18n="slot.1">Accueil des participants à l'EMINES</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">09h30 – 12h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.2">Lancement du sprint, EDA et 1re soumission</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">12h00 – 13h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.3">Pause déjeuner</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">13h00 – 19h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.4">Sprint de modélisation</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">19h00 – 20h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.5">Pause dîner</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">20h00 – 09h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.6">Sprint final</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sp-day__head">
+              <span class="sp-day__tag" data-i18n="schedule.d2_tag">Jour 2</span>
+              <span class="sp-day__date" data-i18n="schedule.d2_date">Dimanche 31 jan. 2027</span>
+            </div>
+            <ul class="sp-timeline">
+              <li class="sp-slot sp-slot--cutoff">
+                <span class="sp-slot__time">09h30</span>
+                <span class="sp-slot__phase" data-i18n="slot.7">Clôture stricte des soumissions</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">10h00 – 12h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.8">Vérification technique du jury et soutenances du Top 5</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">12h30</span>
+                <span class="sp-slot__phase" data-i18n="slot.9">Annonce des résultats et remise des prix</span>
+              </li>
+              <li class="sp-slot">
+                <span class="sp-slot__time">13h00</span>
+                <span class="sp-slot__phase" data-i18n="slot.10">Fin de l'événement</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: Campus, Large Separate Vector Logos & 4-Photo Gallery -->
+    <section class="sp-band sp-band--alt" id="campus">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="campus.title">Lieu &amp; écosystème</h2>
+          <span class="sp-section-aside" data-i18n="campus.aside">Ville Verte, Benguerir</span>
+        </div>
+
+        <div class="sp-campus__top" data-reveal>
+          <div class="sp-inst-logos">
+            <img
+              src="../../assets/web/sponso/um6p_stacked_black_tight.svg"
+              data-um6p-logo
+              class="sp-inst-logo--um6p"
+              alt="UM6P"
+              width="77"
+              height="117"
+            />
+            <span class="sp-inst-divider" aria-hidden="true"></span>
+            <img
+              src="../../assets/logos/um6p/emines_logo_gray.svg"
+              class="sp-inst-logo--emines"
+              alt="EMINES School of Industrial Management"
+              width="259"
+              height="134"
+            />
+          </div>
+
+          <div class="sp-campus__text">
+            <p data-i18n="campus.p1">Implantée à Benguerir au cœur de la Ville Verte, l'Université Mohammed VI Polytechnique (UM6P) articule recherche appliquée et expérimentation technologique grâce à des infrastructures de pointe, dont le supercalculateur Toubkal, des living labs et des plateformes de prototypage.</p>
+            <p data-i18n="campus.p2">Première école de l'UM6P, l'EMINES (School of Industrial Management) forme des ingénieurs-managers en partenariat avec l'École des Mines de Paris (MINES ParisTech). Elle accueille l'événement en présentiel, des soutenances finales à la remise des prix.</p>
+          </div>
+        </div>
+
+        <div class="sp-gallery-lead sp-frame sp-frame--offset-purple" data-reveal>
+          <img
+            src="../../assets/web/sponso/um6p_aerial.jpg"
+            alt="Vue aérienne du campus UM6P"
+            width="1500"
+            height="1001"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="sp-gallery-strip" data-reveal>
+          <img
+            src="../../assets/web/sponso/um6p_pergola.jpg"
+            alt="Pergola et promenade du campus UM6P"
+            width="1440"
+            height="961"
+            loading="lazy"
+          />
+          <img
+            src="../../assets/web/sponso/emines_stairs.jpg"
+            alt="Hall et escalier principal de l'EMINES"
+            width="1280"
+            height="854"
+            loading="lazy"
+          />
+          <img
+            src="../../assets/web/sponso/um6p_aerial_facade.jpg"
+            alt="Façade architecturale du campus UM6P"
+            width="1380"
+            height="921"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Why Partner -->
+    <section class="sp-band" id="why">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="why.title">Pourquoi nous soutenir ?</h2>
+        </div>
+
+        <div class="sp-why__grid">
+          <ul class="sp-pillars" data-reveal>
+            <li class="sp-pillar">
+              <svg class="sp-pillar__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <polygon class="draw-stroke" points="12,3 21,8 21,16 12,21 3,16 3,8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+                <path class="draw-stroke" d="M12 12V21M12 12L21 8M12 12L3 8" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+              <div>
+                <h3 class="sp-pillar__title" data-i18n="why.p3_title">Proximité métier</h3>
+                <p class="sp-pillar__desc" data-i18n="why.p3_desc">Possibilité de soumettre un jeu de données anonymisé ou d'impliquer vos data scientists comme mentors et membres du jury.</p>
+              </div>
+            </li>
+            <li class="sp-pillar">
+              <svg class="sp-pillar__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect class="draw-stroke" x="4" y="3" width="16" height="18" stroke="currentColor" stroke-width="1.6" />
+                <path class="draw-stroke" d="M8 8H16M8 12H16M8 16H12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              </svg>
+              <div>
+                <h3 class="sp-pillar__title" data-i18n="why.p1_title">Recrutement ciblé</h3>
+                <p class="sp-pillar__desc" data-i18n="why.p1_desc">Accès au CV book des participants pour repérer les meilleurs profils en vue de stages PFE ou d'été.</p>
+              </div>
+            </li>
+            <li class="sp-pillar">
+              <svg class="sp-pillar__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path class="draw-stroke" d="M3 20H21M5 17V10M10 17V6M15 17V12M20 17V4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+              </svg>
+              <div>
+                <h3 class="sp-pillar__title" data-i18n="why.p2_title">Marque employeur</h3>
+                <p class="sp-pillar__desc" data-i18n="why.p2_desc">Présence de votre identité visuelle sur l'ensemble des supports physiques et numériques : affiches, bannières, trophées et LinkedIn.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="sp-frame sp-frame--offset-lilac" data-reveal>
+            <img
+              src="../../assets/web/sponso/emines_event_hall.jpg"
+              alt="Hall principal de l'EMINES lors d'un événement"
+              width="1380"
+              height="920"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Offers (Chamfered Official Partner Card + Flat Sponsor Card) -->
+    <section class="sp-band sp-band--alt" id="offers">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="offers.title">Offres de sponsoring</h2>
+          <span class="sp-section-aside" data-i18n="offers.aside">Facturation BDE et EMINES</span>
+        </div>
+
+        <div class="sp-offers__grid" data-reveal>
+          <!-- Official Partner: Chamfered card + solid purple bottom-offset shadow -->
+          <div class="sp-chamfer-wrap">
+            <div class="sp-chamfer-wrap__shadow" aria-hidden="true"></div>
+            <article class="sp-offer-card sp-offer-card--chamfer">
+              <div class="sp-offer-card__head">
+                <h3 class="sp-offer-card__title" data-i18n="offer.off_name">Partenaire Officiel</h3>
+                <span class="sp-offer-card__price">6 000 DH</span>
+              </div>
+              <ul class="sp-offer-list">
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r1">Logo sur tous les supports (affiches, bannières, trophées)</span>
+                </li>
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r2">CV book des participants</span>
+                </li>
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r3">Visibilité numérique et campus</span>
+                </li>
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r4">Participation au jury et à la remise des prix</span>
+                </li>
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r5">Fourniture d'un dataset anonymisé au choix (optionnel)</span>
+                </li>
+                <li class="sp-offer-item">
+                  <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                  <span data-i18n="offer.r6">Naming officiel (« UM6P Kaggle Competition powered by [Partenaire] »)</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Sponsor: Calm sharp flat card -->
+          <article class="sp-offer-card sp-offer-card--flat">
+            <div class="sp-offer-card__head">
+              <h3 class="sp-offer-card__title" data-i18n="offer.co_name">Sponsor</h3>
+              <span class="sp-offer-card__price">3 000 DH</span>
+            </div>
+            <ul class="sp-offer-list">
+              <li class="sp-offer-item">
+                <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+                <span data-i18n="offer.r1">Logo sur tous les supports (affiches, bannières, trophées)</span>
+              </li>
+              <li class="sp-offer-item">
+                <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+                <span data-i18n="offer.r2">CV book des participants</span>
+              </li>
+              <li class="sp-offer-item">
+                <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+                <span data-i18n="offer.r3">Visibilité numérique et campus</span>
+              </li>
+              <li class="sp-offer-item">
+                <svg class="sp-mark-yes" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M3 9.5L7 13.5L15 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+                <span data-i18n="offer.r4">Participation au jury et à la remise des prix</span>
+              </li>
+              <li class="sp-offer-item sp-offer-item--excluded">
+                <svg class="sp-mark-no" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M5 9H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                </svg>
+                <span data-i18n="offer.r5">Fourniture d'un dataset anonymisé au choix (optionnel)</span>
+              </li>
+              <li class="sp-offer-item sp-offer-item--excluded">
+                <svg class="sp-mark-no" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M5 9H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                </svg>
+                <span data-i18n="offer.r6">Naming officiel (« UM6P Kaggle Competition powered by [Partenaire] »)</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="sp-budget-grid" data-reveal>
+          <div class="sp-budget-cell">
+            <h3 class="sp-budget-cell__title" data-i18n="budget.t1">Affectation du budget</h3>
+            <p class="sp-budget-cell__text" data-i18n="budget.d1">Le financement couvre les cash prizes (6 000 DH), la logistique et les supports de communication.</p>
+          </div>
+          <div class="sp-budget-cell">
+            <h3 class="sp-budget-cell__title" data-i18n="budget.t2">Convention &amp; facturation</h3>
+            <p class="sp-budget-cell__text" data-i18n="budget.d2">La convention de partenariat et la facturation sont établies conjointement par le Bureau des Élèves (BDE) et l'administration de l'EMINES.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 7: Dark Closing Contact (Chamfered Primary + Flat Direct) -->
+    <section class="sp-band sp-band--contrast sp-band--closing" id="contact">
+      <div class="sp-container">
+        <div class="sp-ribbon-head">
+          <h2 class="sp-section-ribbon" data-i18n="contact.title">Contact</h2>
+        </div>
+
+        <div class="sp-contact__grid" data-reveal>
+          <div class="sp-chamfer-wrap sp-chamfer-wrap--contrast">
+            <div class="sp-chamfer-wrap__shadow" aria-hidden="true"></div>
+            <div class="sp-contact-card sp-contact-card--chamfer">
+              <span class="sp-contact-card__role" data-i18n="contact.primary_role">Contact principal, club DataLab</span>
+              <h3 class="sp-contact-card__name">DataLab EMINES</h3>
+              <div class="sp-email-row">
+                <a href="mailto:datalab@emines.um6p.ma" class="mono-link mono-link--strong">datalab@emines.um6p.ma</a>
+                <button type="button" class="copy-btn" data-copy-email="datalab@emines.um6p.ma">
+                  <span data-copy-label data-i18n="btn.copy">Copier</span>
+                </button>
+              </div>
+              <div class="sp-contact-card__actions">
+                <a
+                  href="mailto:datalab@emines.um6p.ma?cc=samy.youssoufine@emines.um6p.ma&amp;subject=Sponsoring%20UM6P%20Kaggle%20Competition%202027"
+                  class="action-link"
+                >
+                  <span data-i18n="contact.primary_cta">Envoyer un e-mail</span>
+                  <svg class="icon-arrow icon-arrow--right" width="16" height="14" viewBox="0 0 16 14" fill="none" aria-hidden="true">
+                    <path d="M1.5 7H13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                    <path d="M9 2L14 7L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="sp-contact-card sp-contact-card--flat">
+            <span class="sp-contact-card__role" data-i18n="contact.direct_role">Contact direct, Pôle Sponsoring &amp; Communication</span>
+            <h3 class="sp-contact-card__name">Samy Youssoufine</h3>
+            <div class="sp-email-row">
+              <a href="mailto:samy.youssoufine@emines.um6p.ma" class="mono-link">samy.youssoufine@emines.um6p.ma</a>
+              <button type="button" class="copy-btn" data-copy-email="samy.youssoufine@emines.um6p.ma">
+                <span data-copy-label data-i18n="btn.copy">Copier</span>
+              </button>
+            </div>
+            <div class="sp-email-row">
+              <a href="tel:+212666649801" class="mono-link">+212 6 66 64 98 01</a>
+              <span class="sp-contact-card__role" data-i18n="contact.direct_note">WhatsApp ou appel sur rendez-vous</span>
+            </div>
+            <div class="sp-contact-card__actions">
+              <a href="https://wa.me/212666649801" target="_blank" rel="noopener noreferrer" class="action-link">
+                <span data-i18n="contact.direct_cta">Écrire sur WhatsApp</span>
+                <svg class="icon-arrow icon-arrow--right" width="16" height="14" viewBox="0 0 16 14" fill="none" aria-hidden="true">
+                  <path d="M1.5 7H13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+                  <path d="M9 2L14 7L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sp-closing-bar">
+          <a href="https://datalab.txt.ma/" class="sp-closing-logo" aria-label="DataLab EMINES">
+            <img
+              src="../../assets/logos/color/logo_rect_transparent_white_txt_datalab.svg"
+              data-brand-logo
+              data-fixed-dark="true"
+              alt="DataLab EMINES"
+              width="126"
+              height="41"
+            />
+          </a>
+
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/emines_datalab/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              aria-label="Instagram @emines_datalab"
+              title="Instagram @emines_datalab"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                <rect x="17" y="6" width="2" height="2" fill="currentColor" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/company/emines-data/posts/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              aria-label="LinkedIn DataLab EMINES"
+              title="LinkedIn DataLab EMINES"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 10V17M8 7V7.2M12 17V10M12 13C12 11 13.5 10 15 10C16.5 10 17 11.2 17 13V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./sponso.js"></script>
+</body>
+</html>

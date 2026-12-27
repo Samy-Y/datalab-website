@@ -1,0 +1,1679 @@
+/* ==========================================================================
+   UM6P Kaggle Competition (2nd Edition) - Sponsorship Dossier Styles (V2)
+   True DataLab EMINES Swiss Editorial System (TASTE.md + ../../styles.css)
+   Signature components:
+     - Parallelogram ribbons for section headings
+     - Interlocking 3-segment chevron rows (Dates, Format, Participants, Prix)
+     - Chamfered cards with solid purple bottom-offset shadow (Offers, Contact)
+     - Offset solid-block photo frames
+     - Clean header without navbar, pure typographic hero
+     - JetBrains Mono used sparingly (emails, phone, short time slots, dates)
+   ========================================================================== */
+
+.sponso-page {
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+/* Lock scroll and keep below-the-fold sections hidden until opening animations complete */
+body.is-intro-locking {
+  overflow: hidden;
+  height: 100dvh;
+}
+
+body.is-intro-locking main > section:not(#top) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+main > section:not(#top) {
+  transition: opacity 420ms var(--ease);
+}
+
+/* ---------- Floating Top-Left Utility Controls (NO sticky header/logo) ---------- */
+
+body.is-intro-locking .sp-floating-utils {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sp-floating-utils {
+  position: fixed;
+  top: clamp(14px, 2vw, 22px);
+  left: clamp(14px, 2.5vw, 28px);
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 8px 6px 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  transition: background-color var(--t-med), border-color var(--t-med), opacity 380ms var(--ease);
+}
+
+.sp-floating-utils .lang-dropdown__menu {
+  top: calc(100% + 12px);
+  left: -13px;
+}
+
+.print-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--hairline);
+  background: transparent;
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+
+.print-btn:hover,
+.print-btn:focus-visible {
+  background-color: var(--dl-purple);
+  border-color: var(--dl-purple);
+  color: #FFFFFF;
+}
+
+.print-btn__arrow {
+  transition: transform 180ms var(--ease);
+}
+
+.print-btn:hover .print-btn__arrow {
+  transform: translateY(1.5px);
+}
+
+/* ---------- Full-Bleed Alternating Contrast Bands ---------- */
+
+.sp-band {
+  width: 100%;
+  padding: clamp(56px, 8vw, 96px) 0;
+  border-bottom: 1px solid var(--hairline);
+  transition: background-color var(--t-med), color var(--t-med), border-color var(--t-med);
+}
+
+.sp-band--hero {
+  background-color: var(--surface);
+  padding-top: clamp(84px, 11vw, 128px);
+  padding-bottom: clamp(64px, 9vw, 104px);
+}
+
+.sp-band--alt {
+  background-color: var(--surface-alt);
+}
+
+.sp-band--contrast {
+  background-color: var(--surface-contrast);
+  color: var(--surface-contrast-text);
+  border-bottom-color: var(--surface-contrast-rule);
+}
+
+.sp-band--closing {
+  border-bottom: none;
+  padding-bottom: clamp(44px, 6vw, 68px);
+}
+
+.sp-container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+}
+
+/* Link ergonomics inside dark contrast bands */
+.sp-band--contrast .brand-inline-link,
+.sp-band--contrast .action-link,
+.sp-band--contrast .mono-link {
+  color: #E3C8F3;
+}
+
+.sp-band--contrast .brand-inline-link:hover,
+.sp-band--contrast .brand-inline-link:focus-visible,
+.sp-band--contrast .action-link:hover,
+.sp-band--contrast .action-link:focus-visible,
+.sp-band--contrast .mono-link:hover,
+.sp-band--contrast .mono-link:focus-visible {
+  background-color: #513164;
+  color: #FFFFFF;
+  text-decoration-color: #FFFFFF;
+}
+
+.sp-band--contrast .social-icon-btn {
+  border-color: var(--surface-contrast-rule);
+  color: var(--surface-contrast-text);
+}
+
+.sp-band--contrast .social-icon-btn:hover,
+.sp-band--contrast .social-icon-btn:focus-visible {
+  background-color: #AE87C4;
+  border-color: #AE87C4;
+  color: #FFFFFF;
+}
+
+/* ---------- Signature Parallelogram Section Ribbons ---------- */
+
+.sp-ribbon-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-bottom: clamp(30px, 4.5vw, 48px);
+}
+
+.sp-section-ribbon {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  min-height: 48px;
+  padding: 10px 30px;
+  background-color: var(--dl-purple);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: clamp(1.18rem, 2.2vw, 1.48rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+}
+
+.sp-band--contrast .sp-section-ribbon {
+  background-color: var(--dl-purple-tertiary);
+}
+
+.sp-section-aside {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  font-weight: 300;
+  color: var(--text-muted);
+}
+
+.sp-band--contrast .sp-section-aside {
+  color: var(--surface-contrast-muted);
+}
+
+/* ---------- Band 1: Animated DataLab Logo + Hero Copy + Classic Icon Grid ---------- */
+
+.sp-hero__header {
+  max-width: 820px;
+  margin-bottom: clamp(48px, 7vw, 76px);
+}
+
+.sp-hero__logo-link {
+  position: relative;
+  z-index: 70;
+  display: inline-block;
+  margin-bottom: clamp(28px, 4vw, 40px);
+  text-decoration: none;
+  transform-origin: center center;
+  transition: opacity var(--t-fast);
+}
+
+body.is-intro-locking .sp-hero__logo-link {
+  will-change: transform;
+}
+
+.sp-hero__logo-link:hover {
+  opacity: 0.82;
+}
+
+.sp-logo-svg {
+  display: block;
+  width: clamp(188px, 27vw, 256px);
+  height: auto;
+}
+
+/* Faster entrance animation inspired by main site Home logo */
+.sp-logo-svg .logo-draw {
+  opacity: 0;
+  stroke-dasharray: 102;
+  stroke-dashoffset: 102;
+}
+
+.sp-logo-svg .logo-solid {
+  opacity: 0;
+}
+
+.sp-logo-svg .logo-draw--d {
+  animation: dlDrawStroke 0.30s cubic-bezier(0.37, 0, 0.18, 1) 0.02s forwards;
+}
+.sp-logo-svg .logo-solid--d {
+  animation: dlFadeIn 0.10s ease-out 0.26s forwards;
+}
+
+.sp-logo-svg .logo-draw--t1 {
+  animation: dlDrawStroke 0.16s cubic-bezier(0.37, 0, 0.18, 1) 0.19s forwards;
+}
+.sp-logo-svg .logo-draw--t2 {
+  animation: dlDrawStroke 0.18s cubic-bezier(0.37, 0, 0.18, 1) 0.32s forwards;
+}
+.sp-logo-svg .logo-solid--t {
+  animation: dlFadeIn 0.10s ease-out 0.44s forwards;
+}
+
+.sp-logo-svg .logo-draw--a2 {
+  animation: dlDrawStroke 0.23s cubic-bezier(0.37, 0, 0.18, 1) 0.33s forwards;
+}
+.sp-logo-svg .logo-draw--a2bar {
+  animation: dlDrawStroke 0.13s cubic-bezier(0.37, 0, 0.18, 1) 0.50s forwards;
+}
+.sp-logo-svg .logo-solid--a2 {
+  animation: dlFadeIn 0.10s ease-out 0.58s forwards;
+}
+
+.sp-logo-svg .logo-draw--a3 {
+  animation: dlDrawStroke 0.23s cubic-bezier(0.37, 0, 0.18, 1) 0.59s forwards;
+}
+.sp-logo-svg .logo-draw--a3bar {
+  animation: dlDrawStroke 0.13s cubic-bezier(0.37, 0, 0.18, 1) 0.75s forwards;
+}
+.sp-logo-svg .logo-solid--a3 {
+  animation: dlFadeIn 0.10s ease-out 0.83s forwards;
+}
+
+.sp-logo-svg .logo-draw--b1 {
+  animation: dlDrawStroke 0.15s cubic-bezier(0.37, 0, 0.18, 1) 0.69s forwards;
+}
+.sp-logo-svg .logo-draw--b2 {
+  animation: dlDrawStroke 0.28s cubic-bezier(0.37, 0, 0.18, 1) 0.79s forwards;
+}
+.sp-logo-svg .logo-solid--b {
+  animation: dlFadeIn 0.10s ease-out 1.01s forwards;
+}
+
+.sp-logo-svg .logo-a-dot--1 {
+  opacity: 0;
+  animation: dlFadeIn 0.12s ease-out 0.08s forwards;
+}
+.sp-logo-svg .logo-a-leg--1 {
+  stroke-dasharray: 102;
+  stroke-dashoffset: 102;
+  opacity: 0;
+  animation: dlDrawStroke 0.20s cubic-bezier(0.35, 0, 0.2, 1) 0.17s forwards;
+}
+.sp-logo-svg .logo-a-dot--2 {
+  opacity: 0;
+  animation: dlFadeIn 0.11s ease-out 0.32s forwards;
+}
+.sp-logo-svg .logo-a-leg--2 {
+  stroke-dasharray: 102;
+  stroke-dashoffset: 102;
+  opacity: 0;
+  animation: dlDrawStroke 0.20s cubic-bezier(0.35, 0, 0.2, 1) 0.46s forwards;
+}
+.sp-logo-svg .logo-a-dot--3 {
+  opacity: 0;
+  animation: dlFadeIn 0.11s ease-out 0.61s forwards;
+}
+
+.sp-logo-svg .logo-l-bar {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+.sp-logo-svg .logo-l-cursor {
+  opacity: 0;
+  transform: translateY(43px);
+  animation:
+    dlFadeIn 0.12s ease-out 0.39s forwards,
+    dlCursorLift 0.33s cubic-bezier(0.22, 1, 0.36, 1) 0.51s forwards;
+}
+.sp-logo-svg .logo-l-bar--1 {
+  transform: scaleY(0);
+  animation: dlBarRise 0.33s cubic-bezier(0.22, 1, 0.36, 1) 0.51s forwards;
+}
+.sp-logo-svg .logo-l-bar--2 {
+  transform: scaleY(0);
+  animation: dlBarRise 0.23s cubic-bezier(0.22, 1, 0.36, 1) 0.64s forwards;
+}
+.sp-logo-svg .logo-l-bar--3 {
+  transform: scaleY(0);
+  animation: dlBarRise 0.23s cubic-bezier(0.22, 1, 0.36, 1) 0.69s forwards;
+}
+
+.sp-logo-svg .logo-emines {
+  opacity: 0;
+  animation: dlFadeIn 0.24s cubic-bezier(0.25, 0.1, 0.25, 1) 1.03s forwards;
+}
+
+@keyframes spHeroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sp-hero__title {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(2.65rem, 6.2vw, 4.7rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  opacity: 0;
+  animation: spHeroReveal 0.36s var(--ease) 1.78s forwards;
+}
+
+.sp-title-um6p {
+  display: inline-block;
+  padding: 0.04em 0.28em 0.08em;
+  margin-right: 0.08em;
+  background-color: var(--dl-purple);
+  color: #FFFFFF;
+  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+}
+
+[data-theme="dark"] .sp-title-um6p {
+  background-color: var(--dl-purple-tertiary);
+}
+
+.sp-hero__subtitle {
+  margin: 0 0 26px;
+  font-family: var(--font-body);
+  font-size: clamp(1.38rem, 2.6vw, 1.95rem);
+  font-weight: 200;
+  line-height: 1.24;
+  color: var(--text);
+  opacity: 0;
+  animation: spHeroReveal 0.34s var(--ease) 1.90s forwards;
+}
+
+.sp-hero__subtitle sup {
+  font-size: 0.6em;
+  vertical-align: super;
+  line-height: 0;
+}
+
+.sp-hero__lead {
+  margin: 0 0 14px;
+  max-width: 60ch;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.25vw, 1.08rem);
+  font-weight: 300;
+  line-height: 1.68;
+  color: var(--text);
+  opacity: 0;
+  animation: spHeroReveal 0.34s var(--ease) 2.00s forwards;
+}
+
+.sp-hero__explainer {
+  margin: 0;
+  max-width: 60ch;
+  padding-left: 14px;
+  border-left: 2px solid var(--dl-purple-dark);
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  font-weight: 300;
+  line-height: 1.62;
+  color: var(--text-muted);
+  opacity: 0;
+  animation: spHeroReveal 0.34s var(--ease) 2.08s forwards;
+}
+
+/* Classic Key Facts Grid with Geometric Icons (revealed after logo docks + text) */
+.sp-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--hairline);
+  border-left: 1px solid var(--hairline);
+  opacity: 0;
+  animation: spHeroReveal 0.36s var(--ease) 2.16s forwards;
+}
+
+body.is-intro-done .sp-facts .draw-stroke {
+  stroke-dashoffset: 0;
+}
+
+.sp-fact {
+  padding: 24px 22px 26px;
+  border-right: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sp-fact__icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 6px;
+  color: var(--dl-purple-tertiary);
+}
+
+[data-theme="dark"] .sp-fact__icon {
+  color: var(--dl-purple-light);
+}
+
+/* Animated square 24h clock hands */
+.sp-clock__minute,
+.sp-clock__hour {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.sp-clock__minute {
+  animation: spClockSpin 4.5s linear infinite;
+}
+
+.sp-clock__hour {
+  animation: spClockSpin 24s linear infinite;
+}
+
+@keyframes spClockSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sp-fact__label {
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.sp-fact__value {
+  font-family: var(--font-heading);
+  font-size: clamp(1.18rem, 1.9vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.18;
+  color: var(--text);
+}
+
+.sp-fact__detail {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.48;
+  color: var(--text-muted);
+}
+
+/* ---------- Band 2: Format, Dual Leaderboard Scene & Open Schools List ---------- */
+
+.sp-format__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(32px, 5vw, 60px);
+  align-items: center;
+}
+
+.sp-format__lead {
+  margin: 0 0 20px;
+  font-family: var(--font-body);
+  font-size: clamp(1.22rem, 2vw, 1.45rem);
+  font-weight: 200;
+  line-height: 1.36;
+  color: var(--surface-contrast-text);
+}
+
+.sp-format__body {
+  margin: 0 0 16px;
+  font-size: 0.99rem;
+  font-weight: 300;
+  line-height: 1.68;
+  color: var(--surface-contrast-muted);
+}
+
+.sp-format__note {
+  margin: 24px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--surface-contrast-rule);
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: var(--surface-contrast-muted);
+}
+
+/* Decorative Dual Leaderboard + Foreground Silhouettes Scene */
+.sp-scene-wrap {
+  position: relative;
+}
+
+.sp-scene-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Smooth rank-bar shuffle animations (5 slots, 22px step) */
+.lb-row-pub--1 { animation: lbPub1 9s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-pub--2 { animation: lbPub2 9s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-pub--3 { animation: lbPub3 9s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-pub--4 { animation: lbPub4 9s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-pub--5 { animation: lbPub5 9s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+
+.lb-row-priv--1 { animation: lbPriv1 11s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-priv--2 { animation: lbPriv2 11s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-priv--3 { animation: lbPriv3 11s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-priv--4 { animation: lbPriv4 11s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+.lb-row-priv--5 { animation: lbPriv5 11s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+
+@keyframes lbPub1 {
+  0%, 16% { transform: translateY(0px); }
+  26%, 48% { transform: translateY(22px); }
+  58%, 80% { transform: translateY(44px); }
+  90%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPub2 {
+  0%, 16% { transform: translateY(0px); }
+  26%, 48% { transform: translateY(-22px); }
+  58%, 80% { transform: translateY(-22px); }
+  90%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPub3 {
+  0%, 16% { transform: translateY(0px); }
+  26%, 48% { transform: translateY(22px); }
+  58%, 80% { transform: translateY(-22px); }
+  90%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPub4 {
+  0%, 16% { transform: translateY(0px); }
+  26%, 48% { transform: translateY(-22px); }
+  58%, 80% { transform: translateY(22px); }
+  90%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPub5 {
+  0%, 16% { transform: translateY(0px); }
+  26%, 48% { transform: translateY(0px); }
+  58%, 80% { transform: translateY(-22px); }
+  90%, 100% { transform: translateY(0px); }
+}
+
+@keyframes lbPriv1 {
+  0%, 18% { transform: translateY(0px); }
+  30%, 52% { transform: translateY(44px); }
+  64%, 84% { transform: translateY(22px); }
+  94%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPriv2 {
+  0%, 18% { transform: translateY(0px); }
+  30%, 52% { transform: translateY(0px); }
+  64%, 84% { transform: translateY(-22px); }
+  94%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPriv3 {
+  0%, 18% { transform: translateY(0px); }
+  30%, 52% { transform: translateY(-44px); }
+  64%, 84% { transform: translateY(0px); }
+  94%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPriv4 {
+  0%, 18% { transform: translateY(0px); }
+  30%, 52% { transform: translateY(22px); }
+  64%, 84% { transform: translateY(22px); }
+  94%, 100% { transform: translateY(0px); }
+}
+@keyframes lbPriv5 {
+  0%, 18% { transform: translateY(0px); }
+  30%, 52% { transform: translateY(-22px); }
+  64%, 84% { transform: translateY(-22px); }
+  94%, 100% { transform: translateY(0px); }
+}
+
+/* Foreground silhouette subtle living motion */
+.coder-head--left {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: headNod 4.8s ease-in-out infinite;
+}
+
+.coder-head--right {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: headNod 5.6s ease-in-out 0.9s infinite;
+}
+
+.coder-arm--left {
+  transform-box: fill-box;
+  transform-origin: 18% 18%;
+  animation: armTypeLeft 1.9s ease-in-out infinite;
+}
+
+.coder-arm--right {
+  transform-box: fill-box;
+  transform-origin: 82% 18%;
+  animation: armTypeRight 2.2s ease-in-out 0.4s infinite;
+}
+
+.coder-cursor {
+  animation: termBlink 1.1s steps(1, end) infinite;
+}
+
+.scene-tick--1 {
+  animation: tickFloat 4.2s ease-in-out infinite;
+}
+
+.scene-tick--2 {
+  animation: tickFloat 5.1s ease-in-out 1.2s infinite;
+}
+
+@keyframes headNod {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(2.4deg) translateY(0.8px); }
+}
+
+@keyframes armTypeLeft {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(-4deg); }
+  70% { transform: rotate(2deg); }
+}
+
+@keyframes armTypeRight {
+  0%, 100% { transform: rotate(0deg); }
+  40% { transform: rotate(4.2deg); }
+  75% { transform: rotate(-2deg); }
+}
+
+@keyframes termBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.15; }
+}
+
+@keyframes tickFloat {
+  0%, 100% { transform: translateY(0); opacity: 0.85; }
+  50% { transform: translateY(-4px); opacity: 0.45; }
+}
+
+/* Compact Visual 50/50 Evaluation Split Schematic (nested below matching paragraph) */
+.sp-split-eval {
+  margin-top: 22px;
+  margin-bottom: 22px;
+}
+
+.sp-split-eval__head {
+  margin-bottom: 10px;
+}
+
+.sp-split-eval__title {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--surface-contrast-text);
+}
+
+.sp-split-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--surface-contrast-rule);
+  overflow: hidden;
+}
+
+.sp-split-bar__half {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transform: scaleX(0);
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+}
+
+.sp-split-bar__half--lb {
+  background-color: #E3C8F3;
+  color: #272727;
+  transform-origin: left center;
+  border-right: 2px solid var(--surface-contrast);
+}
+
+.sp-split-bar__half--jury {
+  background-color: #7625A4;
+  color: #FFFFFF;
+  transform-origin: right center;
+}
+
+.sp-split-eval.is-revealed .sp-split-bar__half {
+  transform: scaleX(1);
+}
+
+.sp-split-bar__pct {
+  font-family: var(--font-heading);
+  font-size: 1.48rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.sp-split-bar__name {
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sp-split-legend {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sp-split-legend__item {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  font-size: 0.85rem;
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--surface-contrast-muted);
+}
+
+.sp-split-legend__swatch {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  display: inline-block;
+  transform: translateY(1px);
+}
+
+.sp-split-legend__swatch--lb {
+  background-color: #E3C8F3;
+}
+
+.sp-split-legend__swatch--jury {
+  background-color: #7625A4;
+}
+
+/* Lab Photo + Open UM6P Schools List */
+.sp-schools__grid {
+  margin-top: clamp(44px, 6.5vw, 68px);
+  padding-top: clamp(36px, 5vw, 56px);
+  border-top: 1px solid var(--surface-contrast-rule);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 56px);
+  align-items: start;
+}
+
+.sp-schools__heading {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--surface-contrast-text);
+}
+
+.sp-schools__intro {
+  margin: 0 0 18px;
+  font-size: 0.94rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--surface-contrast-muted);
+}
+
+.sp-schools__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--surface-contrast-rule);
+}
+
+.sp-school-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 10px 14px 0;
+  border-bottom: 1px solid var(--surface-contrast-rule);
+  text-decoration: none;
+  transition: background-color var(--t-fast), padding-left var(--t-fast), color var(--t-fast);
+}
+
+.sp-school-link:hover,
+.sp-school-link:focus-visible {
+  background-color: #513164;
+  padding-left: 12px;
+  color: #FFFFFF;
+}
+
+.sp-school-link__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sp-school-link__abbr {
+  font-family: var(--font-heading);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--surface-contrast-text);
+}
+
+.sp-school-link__full {
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: var(--surface-contrast-muted);
+}
+
+.sp-school-link:hover .sp-school-link__full,
+.sp-school-link:focus-visible .sp-school-link__full {
+  color: #F4F2F6;
+}
+
+.icon-arrow--diag {
+  flex-shrink: 0;
+  transition: transform 200ms var(--ease);
+}
+
+.sp-school-link:hover .icon-arrow--diag,
+.sp-school-link:focus-visible .icon-arrow--diag {
+  transform: translate(3px, -3px);
+}
+
+.sp-schools__more {
+  margin: 16px 0 0;
+  font-size: 0.9rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--surface-contrast-muted);
+}
+
+/* ---------- Solid Offset Photo Frames (matching TASTE.md) ---------- */
+
+.sp-frame {
+  position: relative;
+  border: 1px solid var(--hairline);
+  background-color: var(--surface-alt);
+}
+
+.sp-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sp-frame--offset-purple {
+  box-shadow: 10px 10px 0 var(--shadow-purple);
+}
+
+.sp-frame--offset-lilac {
+  box-shadow: 10px 10px 0 var(--shadow-lilac);
+}
+
+.sp-frame--offset-contrast {
+  border-color: var(--surface-contrast-rule);
+  box-shadow: 10px 10px 0 #7625A4;
+}
+
+/* ---------- Band 3: 2-Day Architectural Timeline (NO logistics note) ---------- */
+
+.sp-schedule__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(32px, 5vw, 60px);
+}
+
+.sp-day__head {
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.sp-day__tag {
+  font-family: var(--font-heading);
+  font-size: 1.18rem;
+  font-weight: 700;
+}
+
+.sp-day__date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sp-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sp-slot {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--hairline);
+  align-items: baseline;
+}
+
+.sp-slot__time {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.sp-slot__phase {
+  font-size: 0.99rem;
+  font-weight: 300;
+  color: var(--text);
+}
+
+.sp-slot--cutoff {
+  border-left: 3px solid var(--dl-red-light);
+  padding-left: 14px;
+  padding-right: 12px;
+  margin-left: -17px;
+  background-color: var(--surface-alt);
+}
+
+.sp-slot--cutoff .sp-slot__time {
+  color: var(--dl-red-light);
+}
+
+[data-theme="dark"] .sp-slot--cutoff .sp-slot__time {
+  color: #E07587;
+}
+
+.sp-slot--cutoff .sp-slot__phase {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+/* ---------- Band 4: Campus, LARGE Tight-Cropped Vector Logos & 4-Photo Gallery ---------- */
+
+.sp-campus__top {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 52px);
+  align-items: center;
+  margin-bottom: clamp(34px, 4.8vw, 48px);
+}
+
+.sp-inst-logos {
+  display: grid;
+  grid-template-columns: auto 1px minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 2.8vw, 34px);
+}
+
+.sp-inst-logo--um6p {
+  height: clamp(114px, 13.5vw, 152px);
+  width: auto;
+}
+
+.sp-inst-divider {
+  width: 1px;
+  height: clamp(88px, 10.5vw, 122px);
+  background-color: var(--text);
+  opacity: 0.25;
+}
+
+.sp-inst-logo--emines {
+  width: 100%;
+  height: auto;
+  max-height: clamp(98px, 11.8vw, 132px);
+  object-fit: contain;
+  object-position: left center;
+  transition: filter var(--t-med);
+}
+
+[data-theme="dark"] .sp-inst-logo--emines {
+  filter: brightness(0) invert(1);
+}
+
+.sp-campus__text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sp-campus__text p {
+  margin: 0;
+  font-size: 0.99rem;
+  font-weight: 300;
+  line-height: 1.68;
+  color: var(--text);
+}
+
+/* 4-photo architectural gallery (all exact 3:2 ratio, zero cropping) */
+.sp-gallery-lead {
+  margin-bottom: 22px;
+}
+
+.sp-gallery-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.sp-gallery-strip img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--hairline);
+}
+
+/* ---------- Band 5: Why Partner ---------- */
+
+.sp-why__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 5vw, 60px);
+  align-items: start;
+}
+
+.sp-pillars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.sp-pillar {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--hairline);
+  align-items: start;
+}
+
+.sp-pillar__icon {
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+  color: var(--dl-purple-tertiary);
+}
+
+[data-theme="dark"] .sp-pillar__icon {
+  color: var(--dl-purple-light);
+}
+
+.sp-pillar__title {
+  margin: 0 0 6px;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.sp-pillar__desc {
+  margin: 0;
+  font-size: 0.97rem;
+  font-weight: 300;
+  line-height: 1.62;
+  color: var(--text-muted);
+}
+
+/* ---------- Band 6: Offers (Chamfered Official Card + Sharp Sponsor) ---------- */
+
+.sp-offers__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(28px, 4vw, 44px);
+  align-items: stretch;
+}
+
+/* Signature chamfered wrapper with solid purple bottom-offset shadow */
+.sp-chamfer-wrap {
+  position: relative;
+  display: flex;
+}
+
+.sp-chamfer-wrap__shadow {
+  position: absolute;
+  inset: 0;
+  background-color: var(--shadow-purple);
+  transform: translateY(10px);
+  clip-path: polygon(28px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 28px);
+}
+
+[data-theme="dark"] .sp-chamfer-wrap__shadow {
+  background-color: var(--dl-purple-dark);
+}
+
+.sp-offer-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background-color: var(--surface);
+  color: var(--text);
+  padding: clamp(28px, 3.8vw, 40px);
+  display: flex;
+  flex-direction: column;
+}
+
+.sp-offer-card--chamfer {
+  clip-path: polygon(28px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 28px);
+}
+
+.sp-offer-card--flat {
+  border: 1px solid var(--hairline);
+}
+
+.sp-offer-card__head {
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--text);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.sp-offer-card__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.32rem, 2.2vw, 1.58rem);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.sp-offer-card__price {
+  font-family: var(--font-heading);
+  font-size: clamp(1.22rem, 2vw, 1.48rem);
+  font-weight: 700;
+  color: var(--link-color);
+  white-space: nowrap;
+}
+
+.sp-offer-card__meta {
+  margin: -10px 0 18px;
+  font-size: 0.9rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.sp-offer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sp-offer-item {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--hairline);
+  align-items: start;
+  font-size: 0.96rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.sp-offer-item:last-child {
+  border-bottom: none;
+}
+
+.sp-offer-item--excluded {
+  color: var(--text-muted);
+  opacity: 0.62;
+}
+
+.sp-mark-yes {
+  margin-top: 2px;
+  color: var(--dl-purple-tertiary);
+}
+
+[data-theme="dark"] .sp-mark-yes {
+  color: var(--dl-purple-light);
+}
+
+.sp-mark-no {
+  margin-top: 2px;
+  color: var(--text-muted);
+}
+
+.sp-budget-grid {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--hairline);
+  border-left: 1px solid var(--hairline);
+  background-color: var(--surface);
+}
+
+.sp-budget-cell {
+  padding: 24px 24px;
+  border-right: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.sp-budget-cell__title {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.sp-budget-cell__text {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.62;
+  color: var(--text-muted);
+}
+
+/* ---------- Band 7: Contact (Chamfered Primary Card + Flat Direct Card) ---------- */
+
+.sp-contact__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 40px);
+  align-items: stretch;
+}
+
+.sp-contact-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: clamp(26px, 3.6vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sp-contact-card--chamfer {
+  background-color: #1C1921;
+  color: var(--surface-contrast-text);
+  clip-path: polygon(24px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 24px);
+}
+
+.sp-chamfer-wrap--contrast .sp-chamfer-wrap__shadow {
+  background-color: var(--dl-purple-tertiary);
+  clip-path: polygon(24px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 24px);
+}
+
+.sp-contact-card--flat {
+  border: 1px solid var(--surface-contrast-rule);
+  background-color: transparent;
+}
+
+.sp-contact-card__role {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--surface-contrast-muted);
+}
+
+.sp-contact-card__name {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--surface-contrast-text);
+}
+
+.sp-email-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: 1px solid var(--surface-contrast-rule);
+  background: transparent;
+  color: var(--surface-contrast-muted);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 400;
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+
+.copy-btn:hover,
+.copy-btn:focus-visible {
+  background-color: #513164;
+  border-color: #AE87C4;
+  color: #FFFFFF;
+}
+
+.copy-btn.is-copied {
+  border-color: #E3C8F3;
+  color: #E3C8F3;
+}
+
+.sp-contact-card__actions {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.icon-arrow--right {
+  transition: transform 200ms var(--ease);
+}
+
+.action-link:hover .icon-arrow--right,
+.action-link:focus-visible .icon-arrow--right {
+  transform: translateX(4px);
+}
+
+.sp-closing-bar {
+  margin-top: clamp(40px, 5.5vw, 60px);
+  padding-top: 24px;
+  border-top: 1px solid var(--surface-contrast-rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sp-closing-logo img {
+  height: 36px;
+  width: auto;
+}
+
+/* ---------- Subtle Scroll & Stroke Reveals ---------- */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.draw-stroke {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  transition: stroke-dashoffset 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+}
+
+.is-revealed .draw-stroke {
+  stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .draw-stroke {
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+  }
+
+  .sp-logo-svg .logo-draw {
+    display: none !important;
+  }
+  .sp-logo-svg .logo-solid,
+  .sp-logo-svg .logo-a-dot,
+  .sp-logo-svg .logo-a-leg,
+  .sp-logo-svg .logo-l-cursor,
+  .sp-logo-svg .logo-l-bar,
+  .sp-logo-svg .logo-emines,
+  .sp-hero__title,
+  .sp-hero__subtitle,
+  .sp-hero__lead,
+  .sp-hero__explainer,
+  .sp-facts {
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+  }
+
+  .sp-split-bar__half {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .sp-clock__minute,
+  .sp-clock__hour,
+  .lb-row-pub--1, .lb-row-pub--2, .lb-row-pub--3, .lb-row-pub--4, .lb-row-pub--5,
+  .lb-row-priv--1, .lb-row-priv--2, .lb-row-priv--3, .lb-row-priv--4, .lb-row-priv--5,
+  .coder-head--left, .coder-head--right, .coder-arm--left, .coder-arm--right,
+  .coder-cursor, .scene-tick--1, .scene-tick--2 {
+    animation: none !important;
+  }
+}
+
+/* ---------- Responsive Layout ---------- */
+
+@media (max-width: 960px) {
+  .sp-format__grid,
+  .sp-schools__grid,
+  .sp-why__grid,
+  .sp-campus__top,
+  .sp-offers__grid,
+  .sp-contact__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sp-inst-logos {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 720px) {
+  .sp-schedule__grid,
+  .sp-budget-grid,
+  .sp-split-bar,
+  .sp-split-legend {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-split-bar__half--lb {
+    border-right: none;
+    border-bottom: 2px solid var(--surface-contrast);
+  }
+
+  .sp-gallery-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-slot {
+    grid-template-columns: 108px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .sp-slot--cutoff {
+    margin-left: 0;
+  }
+
+  .sp-inst-logo--um6p {
+    height: 88px;
+  }
+
+  .sp-inst-logo--emines {
+    max-height: 76px;
+  }
+
+  .sp-inst-divider {
+    height: 68px;
+  }
+}
+
+@media (max-width: 520px) {
+  .sp-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-floating-utils {
+    top: 12px;
+    left: 12px;
+    gap: 10px;
+    padding: 5px 6px 5px 10px;
+  }
+}
+
+/* ---------- Dedicated Light-Forced Print / Export PDF Stylesheet ---------- */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 12mm 14mm;
+  }
+
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --surface: #FFFFFF;
+    --surface-alt: #F4F2F6;
+    --surface-contrast: #FFFFFF;
+    --surface-contrast-text: #272727;
+    --surface-contrast-muted: #5A5561;
+    --surface-contrast-rule: #DED9E4;
+    --text: #272727;
+    --text-muted: #5A5561;
+    --hairline: #CFCAD6;
+    --link-color: #513164;
+  }
+
+  body,
+  .sponso-page {
+    background: #FFFFFF !important;
+    color: #272727 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .sp-floating-utils,
+  .copy-btn,
+  .social-links {
+    display: none !important;
+  }
+
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --logo-ink: #272727;
+    --logo-a-stroke: #513164;
+    --logo-l-bar1: #513164;
+    --logo-l-bar2: #AE87C4;
+    --logo-l-bar3: #7625A4;
+  }
+
+  .sp-band--hero {
+    padding-top: 8px !important;
+  }
+
+  .sp-band {
+    padding: 24px 0 !important;
+    border-bottom: 1px solid #CFCAD6 !important;
+    background: #FFFFFF !important;
+    color: #272727 !important;
+  }
+
+  .sp-band--contrast .sp-format__lead,
+  .sp-band--contrast .sp-schools__heading,
+  .sp-band--contrast .sp-school-link__abbr,
+  .sp-band--contrast .sp-contact-card__name,
+  .sp-contact-card--chamfer {
+    background-color: #FFFFFF !important;
+    color: #272727 !important;
+  }
+
+  .sp-band--contrast .brand-inline-link,
+  .sp-band--contrast .action-link,
+  .sp-band--contrast .mono-link {
+    color: #513164 !important;
+  }
+
+  .sp-inst-logo--emines {
+    filter: none !important;
+  }
+
+  .sp-frame--offset-purple,
+  .sp-frame--offset-lilac,
+  .sp-frame--offset-contrast,
+  .sp-chamfer-wrap__shadow {
+    box-shadow: none !important;
+    display: none;
+  }
+
+  .sp-offer-card--chamfer,
+  .sp-contact-card--chamfer {
+    border: 1.5px solid #513164;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .draw-stroke {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .sp-clock__minute,
+  .sp-clock__hour,
+  .lb-row-pub--1, .lb-row-pub--2, .lb-row-pub--3, .lb-row-pub--4, .lb-row-pub--5,
+  .lb-row-priv--1, .lb-row-priv--2, .lb-row-priv--3, .lb-row-priv--4, .lb-row-priv--5,
+  .coder-head--left, .coder-head--right, .coder-arm--left, .coder-arm--right,
+  .coder-cursor, .scene-tick--1, .scene-tick--2 {
+    animation: none !important;
+  }
+
+  body.is-intro-locking {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  main > section:not(#top) {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .sp-logo-svg .logo-draw {
+    display: none !important;
+  }
+  .sp-logo-svg .logo-solid,
+  .sp-logo-svg .logo-a-dot,
+  .sp-logo-svg .logo-a-leg,
+  .sp-logo-svg .logo-l-cursor,
+  .sp-logo-svg .logo-l-bar,
+  .sp-logo-svg .logo-emines,
+  .sp-hero__title,
+  .sp-hero__subtitle,
+  .sp-hero__lead,
+  .sp-hero__explainer,
+  .sp-facts {
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+  }
+
+  .sp-split-bar__half {
+    transform: none !important;
+  }
+
+  .sp-split-bar__half--lb {
+    background-color: #E3C8F3 !important;
+    color: #272727 !important;
+  }
+
+  .sp-split-bar__half--jury {
+    background-color: #513164 !important;
+    color: #FFFFFF !important;
+  }
+
+  .sp-split-eval__title {
+    color: #272727 !important;
+  }
+
+  .sp-fact,
+  .sp-slot,
+  .sp-pillar,
+  .sp-offer-card,
+  .sp-budget-cell,
+  .sp-contact-card,
+  .sp-gallery-lead,
+  .sp-gallery-strip,
+  .sp-scene-wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
