@@ -105,7 +105,8 @@
       'contact.direct_cta': 'Écrire sur WhatsApp',
       'btn.copy': 'Copier',
       'btn.copied': 'Copié',
-      'aria.print': 'Exporter ou imprimer en PDF',
+      'aria.print': 'Télécharger le dossier en PDF',
+      'pdf.file': 'UM6P_Kaggle_Competition_2027_Sponsoring_FR.pdf',
       'aria.theme': 'Basculer le thème clair ou sombre',
       'aria.lang': 'Changer de langue',
     },
@@ -197,7 +198,8 @@
       'contact.direct_cta': 'Message on WhatsApp',
       'btn.copy': 'Copy',
       'btn.copied': 'Copied',
-      'aria.print': 'Export or print as PDF',
+      'aria.print': 'Download sponsorship dossier (PDF)',
+      'pdf.file': 'UM6P_Kaggle_Competition_2027_Sponsoring_EN.pdf',
       'aria.theme': 'Toggle light or dark theme',
       'aria.lang': 'Switch language',
     },
@@ -247,6 +249,8 @@
     if (printBtn) {
       printBtn.setAttribute('aria-label', dict['aria.print']);
       printBtn.setAttribute('title', dict['aria.print']);
+      printBtn.setAttribute('href', './' + dict['pdf.file']);
+      printBtn.setAttribute('download', dict['pdf.file']);
     }
     var themeBtn = document.querySelector('[data-theme-toggle]');
     if (themeBtn) themeBtn.setAttribute('aria-label', dict['aria.theme']);
@@ -257,11 +261,6 @@
   }
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('#printDossierBtn')) {
-      window.print();
-      return;
-    }
-
     if (e.target.closest('[data-theme-toggle]')) {
       state.theme = state.theme === 'light' ? 'dark' : 'light';
       try { localStorage.setItem('datalab_theme', state.theme); } catch (err) {}
