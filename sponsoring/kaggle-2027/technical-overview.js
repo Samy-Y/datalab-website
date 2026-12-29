@@ -1,7 +1,7 @@
 /**
- * UM6P Kaggle Competition (2nd Edition) - SOLE Technical & Logistical Dossier Logic
+ * UM6P Kaggle Competition (2nd Edition) - Technical & Logistical Overview Logic
  * Bilingual (EN default / FR switchable), Light/Dark theme sync with main site,
- * dedicated SOLE PDF download (EN/FR), copy-to-clipboard email, FLIP logo intro,
+ * dedicated Technical Overview PDF download (EN/FR), copy-to-clipboard email, FLIP logo intro,
  * and subtle scroll reveals.
  */
 (function () {
@@ -118,12 +118,12 @@
       'pslot.13_t': 'Closed-door jury deliberation',
       'pslot.13_d': 'Consolidation of Private Leaderboard (50%) and jury grades (50%). Jury Day 2 lunch coordinated with SOLE.',
       'pslot.14_t': 'Awards ceremony & photocall (Amphitheater A)',
-      'pslot.14_d': 'Results announcement, Top 3 trophies, sponsor-funded cash prizes (6,000 DH), jury and winning teams (Top 3) gift bags, and official photos.',
+      'pslot.14_d': 'Results announcement, Top 3 trophies, sponsor-funded cash prizes (6,000 DH), and official photos.',
       'pslot.15_t': 'Event closing',
 
       'logistics.title': 'Logistical requirements',
       'logistics.aside': 'Moroccan market benchmarks & SOLE-quoted items',
-      'logistics.intro': 'The table below summarizes the six logistical items for the event. Where internal UM6P framework rates apply, pricing is marked TBD / SOLE and excluded from the partial total. Other unit costs in MAD (DH) reflect public catalog benchmarks from established Moroccan suppliers and may be lower if internal stock or campus agreements are used.',
+      'logistics.intro': 'The table below summarizes the five logistical items for the event. Where internal UM6P framework rates apply, pricing is marked TBD / SOLE and excluded from the partial total. Other unit costs in MAD (DH) reflect public catalog benchmarks from established Moroccan suppliers and may be lower if internal stock or campus agreements are used.',
       'table.th_item': 'Item & specifications',
       'table.th_qty': 'Quantity',
       'table.th_src': 'Unit benchmark & source',
@@ -154,13 +154,6 @@
       'row4.qty_sub': '1st, 2nd & 3rd place',
       'row4.unit': '~300 DH / engraved trophy',
 
-      'row5.name': 'Gift bags (jury & winners only)',
-      'row5.spec': 'For the 4 jurors and Top 3 winning teams only (max. 12 winners, not for other finalists, participants, or organizers). Existing UM6P branded goodies are preferred if available; otherwise a standard kit (tote bag, mug, notebook, pen).',
-      'row5.qty': 'Up to 16 bags',
-      'row5.qty_sub': '4 jurors + max. 12 winners',
-      'row5.unit': '~180 DH / kit (0 DH if UM6P stock)',
-      'row5.cost_note': 'or in-kind UM6P stock',
-
       'row6.name': 'Afternoon coffee break (Day 1)',
       'row6.spec': 'Saturday afternoon service for on-site attendees (~100 students, 4 jurors, and up to 14 DataLab organizers). Pricing handled by SOLE.',
       'row6.qty': '≤ 118 persons',
@@ -169,7 +162,8 @@
       'row6.cost': 'TBD / SOLE',
 
       'table.tot_label': 'Partial indicative estimate (excl. items TBD by SOLE)',
-      'table.tot_sub': '~5,234 DH if existing UM6P goodies are supplied in kind. Excludes jury accommodation/catering and coffee break (TBD / SOLE).',
+      'table.tot_sub': 'Excludes jury accommodation/catering and coffee break (TBD / SOLE).',
+      'logistics.footnote': '* Optional idea: gift bags (e.g. notebook, pen, or UM6P goodies) are excluded from this list since participating students are already from UM6P; if stock is already available on campus, a small welcome kit could optionally be considered for the 4 jury members.',
 
       'scope.t1': 'Cash prizes (6,000 DH) · Funded by sponsors',
       'scope.d1': 'The 6,000 DH prize pool (3,000 / 2,000 / 1,000 DH) is funded exclusively by corporate sponsors. The EMINES Student Union (BDE) processes accounting transactions and invoicing only and does not finance any event cost.',
@@ -185,7 +179,7 @@
       'btn.copy': 'Copy',
       'btn.copied': 'Copied',
       'aria.print': 'Download technical overview dossier (PDF)',
-      'pdf.file': 'UM6P_Kaggle_Competition_2027_SOLE_EN.pdf',
+      'pdf.file': 'UM6P_Kaggle_Competition_2027_Technical_Overview_EN.pdf',
       'aria.theme': 'Toggle light or dark theme',
       'aria.lang': 'Switch language',
     },
@@ -295,12 +289,12 @@
       'pslot.13_t': 'Délibération du jury à huis clos',
       'pslot.13_d': 'Consolidation des scores Private Leaderboard (50 %) et jury (50 %). Déjeuner Jour 2 du jury coordonné avec SOLE.',
       'pslot.14_t': 'Remise des prix & photocall (Amphithéâtre A)',
-      'pslot.14_d': 'Annonce du palmarès, remise des 3 trophées, des cash prizes sponsors (6 000 DH), des gift bags jurés et gagnants (Top 3) et photos officielles.',
+      'pslot.14_d': 'Annonce du palmarès, remise des 3 trophées, des cash prizes sponsors (6 000 DH) et photos officielles.',
       'pslot.15_t': 'Clôture de la compétition',
 
       'logistics.title': 'Besoins logistiques',
       'logistics.aside': 'Références marché Maroc & postes à définir par SOLE',
-      'logistics.intro': "Le tableau ci-dessous récapitule les six postes logistiques de l'événement. Lorsque les tarifs cadres internes de l'UM6P s'appliquent, les montants sont indiqués « À définir / SOLE » et exclus du total partiel. Les autres estimations en dirhams (DH) s'appuient sur les tarifs publics de fournisseurs marocains établis et pourront être réduites selon les stocks ou accords internes.",
+      'logistics.intro': "Le tableau ci-dessous récapitule les cinq postes logistiques de l'événement. Lorsque les tarifs cadres internes de l'UM6P s'appliquent, les montants sont indiqués « À définir / SOLE » et exclus du total partiel. Les autres estimations en dirhams (DH) s'appuient sur les tarifs publics de fournisseurs marocains établis et pourront être réduites selon les stocks ou accords internes.",
       'table.th_item': 'Poste & spécifications',
       'table.th_qty': 'Quantité',
       'table.th_src': 'Référence unitaire & source',
@@ -331,13 +325,6 @@
       'row4.qty_sub': '1er, 2e et 3e prix',
       'row4.unit': '~300 DH / trophée gravé',
 
-      'row5.name': 'Gift bags (jurés & gagnants uniquement)',
-      'row5.spec': "Destinés exclusivement aux 4 jurés et aux équipes gagnantes du Top 3 (max. 12 lauréats, non prévus pour les autres finalistes, participants ou organisateurs). Un assortiment de goodies UM6P existants est privilégié si disponible ; à défaut, kit standard (tote bag, mug, carnet, stylo).",
-      'row5.qty': "Jusqu'à 16 sacs",
-      'row5.qty_sub': '4 jurés + max. 12 gagnants',
-      'row5.unit': '~180 DH / kit (0 DH si stock UM6P)',
-      'row5.cost_note': 'ou dotation stock UM6P',
-
       'row6.name': 'Pause-café après-midi (Jour 1)',
       'row6.spec': "Service du samedi après-midi pour les personnes présentes sur site (~100 étudiants, 4 jurés et jusqu'à 14 membres DataLab). Tarification gérée par SOLE.",
       'row6.qty': '≤ 118 personnes',
@@ -346,7 +333,8 @@
       'row6.cost': 'À définir / SOLE',
 
       'table.tot_label': 'Estimation indicative partielle (hors postes à définir par SOLE)',
-      'table.tot_sub': "~5 234 DH si les goodies proviennent du stock UM6P existant. Hors hébergement/repas du jury et pause-café (à définir / SOLE).",
+      'table.tot_sub': 'Hors hébergement/repas du jury et pause-café (à définir / SOLE).',
+      'logistics.footnote': "* Idée optionnelle : les sacs de goodies (ex. carnet, stylo ou goodies UM6P) sont exclus de cette liste car les étudiants participants sont déjà issus de l'UM6P ; si un stock existe déjà sur le campus, un petit kit de bienvenue pourrait éventuellement être envisagé pour les 4 membres du jury.",
 
       'scope.t1': 'Cash prizes (6 000 DH) · Financés par les sponsors',
       'scope.d1': "L'enveloppe de 6 000 DH (3 000 / 2 000 / 1 000 DH) est financée intégralement par les sponsors entreprises. Le Bureau des Élèves (BDE) de l'EMINES assure uniquement la gestion comptable des transactions et la facturation, sans financer l'événement.",
@@ -362,7 +350,7 @@
       'btn.copy': 'Copier',
       'btn.copied': 'Copié',
       'aria.print': 'Télécharger le dossier technique (PDF)',
-      'pdf.file': 'UM6P_Kaggle_Competition_2027_SOLE_FR.pdf',
+      'pdf.file': 'UM6P_Kaggle_Competition_2027_Technical_Overview_FR.pdf',
       'aria.theme': 'Basculer le thème clair ou sombre',
       'aria.lang': 'Changer de langue',
     },
@@ -372,7 +360,7 @@
   var state = { lang: 'en', theme: 'light' };
 
   try {
-    var savedLang = localStorage.getItem('datalab_sole_lang');
+    var savedLang = localStorage.getItem('datalab_tech_lang');
     if (savedLang === 'en' || savedLang === 'fr') state.lang = savedLang;
     var savedTheme = localStorage.getItem('datalab_theme');
     if (savedTheme === 'dark' || savedTheme === 'light') state.theme = savedTheme;
@@ -463,7 +451,7 @@
     var opt = e.target.closest('[data-set-lang]');
     if (opt) {
       state.lang = opt.getAttribute('data-set-lang');
-      try { localStorage.setItem('datalab_sole_lang', state.lang); } catch (err) {}
+      try { localStorage.setItem('datalab_tech_lang', state.lang); } catch (err) {}
       applyLang();
     }
 

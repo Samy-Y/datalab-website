@@ -1,6 +1,6 @@
 # Récapitulatif : Dossier technique & logistique (UM6P Kaggle Competition 2027)
 
-Ce document récapitule l'ensemble des fichiers, des choix de contenu et de design, du chiffrage logistique et des vérifications effectuées pour la fiche technique et logistique (`sole.html` et ses PDFs). Les noms de fichiers existants sont conservés afin de préserver les liens déjà partagés ; seul le contenu interne est recentré en dossier technique & logistique, avec mention de **Student Organizations, Leadership & Engagement (SOLE)** uniquement lorsque SOLE est directement concerné.
+Ce document récapitule l'ensemble des fichiers, des choix de contenu et de design, du chiffrage logistique et des vérifications effectuées pour la fiche technique et logistique (`technical-overview.html` et ses PDFs). Le contenu est centré sur le dossier technique & logistique, avec mention de **Student Organizations, Leadership & Engagement (SOLE)** uniquement lorsque SOLE est directement concerné.
 
 ---
 
@@ -9,16 +9,16 @@ Ce document récapitule l'ensemble des fichiers, des choix de contenu et de desi
 Tous les livrables finaux se trouvent dans `sponsoring/kaggle-2027/` (à côté du dossier de sponsoring principal, laissé intact) :
 
 ### Page web bilingue (EN par défaut / FR commutable)
-- `sponsoring/kaggle-2027/sole.html` : Page HTML principale (`noindex, nofollow, noarchive, nosnippet`, thème clair/sombre synchronisé via `datalab_theme`, langue mémorisée via `datalab_sole_lang`).
-- `sponsoring/kaggle-2027/sole.css` : Feuille de style dédiée étendant `../../styles.css` et `./sponso.css` (règles `TASTE.md` : `border-radius: 0`, zéro dégradé, filets `1px`, tableau 4 colonnes responsive, `@media print` propre).
-- `sponsoring/kaggle-2027/sole.js` : Logique interactive (bascule EN/FR incluant les textes SVG, bascule light/dark, téléchargement PDF dynamique selon la langue, copie des e-mails, animation FLIP du logo DataLab et révélations au scroll).
+- `sponsoring/kaggle-2027/technical-overview.html` : Page HTML principale (`noindex, nofollow, noarchive, nosnippet`, thème clair/sombre synchronisé via `datalab_theme`, langue mémorisée via `datalab_tech_lang`).
+- `sponsoring/kaggle-2027/technical-overview.css` : Feuille de style dédiée étendant `../../styles.css` et `./sponso.css` (règles `TASTE.md` : `border-radius: 0`, zéro dégradé, filets `1px`, tableau 4 colonnes responsive, `@media print` propre).
+- `sponsoring/kaggle-2027/technical-overview.js` : Logique interactive (bascule EN/FR incluant les textes SVG, bascule light/dark, téléchargement PDF dynamique selon la langue, copie des e-mails, animation FLIP du logo DataLab et révélations au scroll).
 
 ### Sources & PDF LaTeX (XeLaTeX)
-- `sponsorship files/kaggle 2/pdf/sole_en.tex` : Source LaTeX en anglais (3 pages A4).
-- `sponsorship files/kaggle 2/pdf/sole_fr.tex` : Source LaTeX en français (3 pages A4).
-- `sponsorship files/kaggle 2/pdf/build_pdfs.ps1` : Script de compilation couvrant les 4 PDFs (`dossier_fr`, `dossier_en`, `sole_en`, `sole_fr`).
-- `sponsoring/kaggle-2027/UM6P_Kaggle_Competition_2027_SOLE_EN.pdf` : PDF anglais compilé.
-- `sponsoring/kaggle-2027/UM6P_Kaggle_Competition_2027_SOLE_FR.pdf` : PDF français compilé.
+- `sponsorship files/kaggle 2/pdf/technical_overview_en.tex` : Source LaTeX en anglais (3 pages A4).
+- `sponsorship files/kaggle 2/pdf/technical_overview_fr.tex` : Source LaTeX en français (3 pages A4).
+- `sponsorship files/kaggle 2/pdf/build_pdfs.ps1` : Script de compilation couvrant les 4 PDFs (`dossier_fr`, `dossier_en`, `technical_overview_en`, `technical_overview_fr`).
+- `sponsoring/kaggle-2027/UM6P_Kaggle_Competition_2027_Technical_Overview_EN.pdf` : PDF anglais compilé.
+- `sponsoring/kaggle-2027/UM6P_Kaggle_Competition_2027_Technical_Overview_FR.pdf` : PDF français compilé.
 
 ---
 
@@ -59,7 +59,7 @@ La page suit la direction artistique Swiss Editorial de DataLab (`TASTE.md`), sa
      - `09:30–10:00` : Audit technique & vérification de reproductibilité du code.
      - `10:00–11:30` : Soutenances Top 5 en Amphi A (10 min pitch + 5 min Q&R) devant les 4 jurés sponsors/partenaires.
      - `11:30–12:30` : Délibération à huis clos (déjeuner jury coordonné avec SOLE).
-     - `12:30–13:00` : Remise des prix & photocall (Amphi A) : 3 trophées, 6 000 DH sponsors, gift bags jurés et équipes gagnantes (Top 3).
+     - `12:30–13:00` : Remise des prix & photocall (Amphi A) : 3 trophées, 6 000 DH sponsors et photos officielles.
      - `13:00` : Clôture de l'événement.
 5. **Besoins logistiques & chiffrage (`#logistics`)** (tableau 4 colonnes sans colonne de priorité) :
 
@@ -69,9 +69,10 @@ La page suit la direction artistique Swiss Editorial de DataLab (`TASTE.md`), sa
 | **Badges & tours de cou** | 118 unités | ~25 DH/unité (`Imprimi.ma`) | **2 950 DH** |
 | **Roll-ups & photocall** *(annuler entièrement le photocall, sans impression, si aucune structure alu n'est disponible sur site)* | 2 roll-ups + 1 bâche | 492 DH/u + ~400 DH bâche (`Imprimerie.ma`) | **1 384 DH** |
 | **Trophées du podium** *(verre gravé avec coffret)* | 3 trophées | ~300 DH/unité (`Tropheepersonnalise.ma`) | **900 DH** |
-| **Gift bags (jurés & gagnants Top 3 uniquement)** *(stock goodies UM6P privilégié)* | ≤ 16 sacs *(4 + ≤ 12)* | ~180 DH/kit ou `0 DH` si stock UM6P (`Objetpublicitaire.ma`, `MeetPro.ma`) | **2 880 DH** |
 | **Pause-café (Jour 1 après-midi)** *(≤ 14 membres bureau DataLab inclus ; géré par SOLE)* | ≤ 118 pers. | À définir / SOLE | À définir / SOLE |
-| **Estimation indicative partielle** *(hors postes À définir / SOLE ; ~5 234 DH si goodies stock UM6P)* | | | **8 114 DH** |
+| **Estimation indicative partielle** *(hors postes À définir / SOLE)* | | | **5 234 DH** |
+
+> *Idée optionnelle : les sacs de goodies (ex. carnet, stylo ou goodies UM6P) ont été retirés du chiffrage et du programme, car les étudiants participants sont déjà issus de l'UM6P ; si un stock existe déjà sur le campus, un petit kit de bienvenue pourrait éventuellement être envisagé pour les 4 membres du jury.*
 
 - **Hors périmètre budgétaire / plateforme gratuite** :
   - **Cash prizes (6 000 DH)** : financés exclusivement par les sponsors (le BDE ne gère que les transactions comptables et la facturation).
@@ -84,5 +85,4 @@ La page suit la direction artistique Swiss Editorial de DataLab (`TASTE.md`), sa
 
 - **Conformité `TASTE.md`** : aucun tiret cadratin, aucune flèche Unicode, `border-radius: 0`, aucun dégradé, syntaxe JS (`node --check`) et parité EN/FR vérifiées.
 - **Contrôle des corrections** : zéro mention obsolète (`Student Life`, `Vie Étudiante`, effectif `115`, `24 513 DH`, `20 193 DH`, `4 roll-ups`, `24 sacs`, `70 DH`, fournisseurs retirés, colonne priorité, ou gestion séparée payante de Kaggle).
-- **E-mail `email_sole.html`** : sigle corrigé en `Student Organizations, Leadership & Engagement (SOLE)`.
-- **PDF LaTeX** : compilation XeLaTeX (2 passes) de `sole_en.tex` et `sole_fr.tex`, puis inspection visuelle des 6 pages générées (3 pages A4 par langue, schéma vertical TikZ côte à côte en page 2, tableau 4 colonnes sans coupure).
+- **PDF LaTeX** : compilation XeLaTeX (2 passes) de `technical_overview_en.tex` et `technical_overview_fr.tex`, puis inspection visuelle des 6 pages générées (3 pages A4 par langue, schéma vertical TikZ côte à côte en page 2, tableau 4 colonnes sans coupure).

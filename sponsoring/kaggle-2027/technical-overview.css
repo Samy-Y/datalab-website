@@ -469,6 +469,14 @@
   white-space: nowrap;
 }
 
+.sole-footnote {
+  margin: 12px 0 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  font-weight: 300;
+  color: var(--text-muted);
+}
+
 /* ---------- Responsive Rules ---------- */
 
 @media (max-width: 960px) {
